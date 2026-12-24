@@ -367,7 +367,8 @@
    ],
    "who": "gronk",
    "place": "hill",
-   "light": "sunset"
+   "light": "sunset",
+   "with": true
   },
   {
    "move": "land",

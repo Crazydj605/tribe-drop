@@ -321,7 +321,8 @@
    "say": [
     "Pip aims his at the ground."
    ],
-   "who": "pip"
+   "who": "pip",
+   "with": true
   },
   {
    "move": "talk",
