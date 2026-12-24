@@ -1,0 +1,7 @@
+google-*.json
+*token*
+.env*
+*.log
+out/
+node_modules/
+__pycache__/
