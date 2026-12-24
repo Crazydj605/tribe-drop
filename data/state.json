@@ -1,11 +1,13 @@
 {
- "pause": true,
- "n": 0,
- "ask": 5,
+ "pause": false,
+ "n": 1,
+ "ask": 4,
  "used": [
   "ai"
  ],
- "sent": {},
+ "sent": {
+  "e001": "djYrsGoqi14"
+ },
  "waiting": null,
  "start": {
   "danger": "tigers",
@@ -13,5 +15,9 @@
   "light": "night",
   "throne": true
  },
- "last": null
+ "last": {
+  "id": "e001",
+  "youtube": "djYrsGoqi14",
+  "at": "2026-12-24T19:00:00-05:00"
+ }
 }
