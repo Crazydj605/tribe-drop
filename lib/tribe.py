@@ -64,6 +64,8 @@ def slot(s):
             if x > t: return x
 def post(id):
     s = load(); E = json.loads((root / f'episodes/{id}.json').read_text(encoding='utf8'))
+    if E.get('test') or not re.fullmatch(r'e\d{3,5}', id) or '@test' in str((E.get('comment') or {}).get('user')): sys.exit(id + ' is a test and may never be posted')
+    if s.get('pause'): sys.exit('paused')
     if id in s['sent']: return print('was already uploaded')
     from youtube import service; from googleapiclient.http import MediaFileUpload; ask = s['ask'] > 0; at = None if ask else slot(s); st = {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False}; at and st.update(publishAt=at.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'))
     d = 'We drop things from the future on an early tribe. It never goes well.\nWhat should fall next? The top comment decides the next video.\n\n#shorts #animation #cartoon'

@@ -2,7 +2,7 @@ name: Make a video
 # By hand, or called by day.yml. It never runs for other people's changes, and nothing here can post.
 on:
   workflow_dispatch:
-    inputs: {id: {description: 'episode', default: 'e002', type: string}}
+    inputs: {id: {description: 'episode', default: x002, type: string}}
   workflow_call:
     inputs: {id: {required: true, type: string}}
 permissions: {contents: read}
