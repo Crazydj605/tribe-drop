@@ -1,0 +1,361 @@
+{
+ "object": {
+  "name": "a washing machine",
+  "size": 1.4,
+  "top": 0.82,
+  "face": [
+   500.0,
+   330.0,
+   0.9
+  ],
+  "shapes": [
+   {
+    "t": "box",
+    "c": "#555b66",
+    "x": 210.0,
+    "y": 905.0,
+    "W": 100.0,
+    "H": 50.0,
+    "r": 12.0
+   },
+   {
+    "t": "box",
+    "c": "#555b66",
+    "x": 690.0,
+    "y": 905.0,
+    "W": 100.0,
+    "H": 50.0,
+    "r": 12.0
+   },
+   {
+    "t": "box",
+    "c": "#f4f7fb",
+    "x": 150.0,
+    "y": 180.0,
+    "W": 700.0,
+    "H": 745.0,
+    "r": 50.0
+   },
+   {
+    "t": "box",
+    "c": "#b9d3ea",
+    "x": 180.0,
+    "y": 205.0,
+    "W": 640.0,
+    "H": 125.0,
+    "r": 24.0
+   },
+   {
+    "t": "box",
+    "c": "#ffffff",
+    "x": 215.0,
+    "y": 235.0,
+    "W": 190.0,
+    "H": 65.0,
+    "r": 14.0
+   },
+   {
+    "t": "oval",
+    "c": "#e8473f",
+    "x": 620.0,
+    "y": 268.0,
+    "rx": 45.0,
+    "ry": 45.0,
+    "r": 0.0
+   },
+   {
+    "t": "line",
+    "c": "#ffffff",
+    "w": 12.0,
+    "p": [
+     [
+      620.0,
+      268.0
+     ],
+     [
+      620.0,
+      232.0
+     ]
+    ],
+    "ink": 0
+   },
+   {
+    "t": "oval",
+    "c": "#ffc933",
+    "x": 745.0,
+    "y": 268.0,
+    "rx": 32.0,
+    "ry": 32.0,
+    "r": 0.0
+   },
+   {
+    "t": "oval",
+    "c": "#c3cbd6",
+    "x": 500.0,
+    "y": 625.0,
+    "rx": 265.0,
+    "ry": 265.0,
+    "r": 0.0
+   },
+   {
+    "t": "oval",
+    "c": "#3fb4f0",
+    "x": 500.0,
+    "y": 625.0,
+    "rx": 205.0,
+    "ry": 205.0,
+    "r": 0.0
+   },
+   {
+    "t": "blob",
+    "c": "#1c84d6",
+    "p": [
+     [
+      305.0,
+      645.0
+     ],
+     [
+      400.0,
+      605.0
+     ],
+     [
+      500.0,
+      660.0
+     ],
+     [
+      600.0,
+      610.0
+     ],
+     [
+      697.0,
+      645.0
+     ],
+     [
+      650.0,
+      765.0
+     ],
+     [
+      500.0,
+      825.0
+     ],
+     [
+      350.0,
+      765.0
+     ]
+    ],
+    "ink": 0
+   },
+   {
+    "t": "blob",
+    "c": "#ff7a59",
+    "p": [
+     [
+      370.0,
+      660.0
+     ],
+     [
+      430.0,
+      620.0
+     ],
+     [
+      500.0,
+      690.0
+     ],
+     [
+      460.0,
+      750.0
+     ],
+     [
+      390.0,
+      730.0
+     ]
+    ]
+   },
+   {
+    "t": "blob",
+    "c": "#ffd23f",
+    "p": [
+     [
+      530.0,
+      700.0
+     ],
+     [
+      610.0,
+      650.0
+     ],
+     [
+      650.0,
+      710.0
+     ],
+     [
+      590.0,
+      770.0
+     ],
+     [
+      540.0,
+      750.0
+     ]
+    ]
+   },
+   {
+    "t": "oval",
+    "c": "#ffffff",
+    "x": 420.0,
+    "y": 535.0,
+    "rx": 30.0,
+    "ry": 55.0,
+    "r": 45.0,
+    "ink": 0
+   },
+   {
+    "t": "oval",
+    "c": "#dff6ff",
+    "x": 585.0,
+    "y": 570.0,
+    "rx": 25.0,
+    "ry": 25.0,
+    "r": 0.0
+   },
+   {
+    "t": "oval",
+    "c": "#dff6ff",
+    "x": 545.0,
+    "y": 515.0,
+    "rx": 15.0,
+    "ry": 15.0,
+    "r": 0.0
+   },
+   {
+    "t": "box",
+    "c": "#8a95a5",
+    "x": 745.0,
+    "y": 580.0,
+    "W": 45.0,
+    "H": 100.0,
+    "r": 18.0
+   },
+   {
+    "t": "oval",
+    "c": "#ffffff",
+    "x": 240.0,
+    "y": 160.0,
+    "rx": 55.0,
+    "ry": 50.0,
+    "r": 0.0
+   },
+   {
+    "t": "oval",
+    "c": "#ffffff",
+    "x": 315.0,
+    "y": 140.0,
+    "rx": 65.0,
+    "ry": 60.0,
+    "r": 0.0
+   },
+   {
+    "t": "oval",
+    "c": "#ffffff",
+    "x": 390.0,
+    "y": 165.0,
+    "rx": 45.0,
+    "ry": 40.0,
+    "r": 0.0
+   }
+  ]
+ },
+ "beats": [
+  {
+   "move": "fix",
+   "say": [
+    "It lands right on top of the problem."
+   ],
+   "how": "squash"
+  },
+  {
+   "move": "stare",
+   "say": [
+    "It has one big eye.",
+    "Nobody blinks."
+   ],
+   "place": "camp",
+   "light": "day"
+  },
+  {
+   "move": "smash",
+   "say": [
+    "The chief hits it.",
+    "The club loses."
+   ]
+  },
+  {
+   "move": "talk",
+   "say": [
+    "It ate my stinky fur.",
+    "Give it back!"
+   ],
+   "who": "luma",
+   "mood": "worried"
+  },
+  {
+   "move": "ride",
+   "say": [
+    "Pip sits on top during spin.",
+    "Goodbye, Pip."
+   ],
+   "who": "pip"
+  },
+  {
+   "move": "worship",
+   "say": [
+    "The fur returns smelling like flowers.",
+    "They pray."
+   ]
+  },
+  {
+   "move": "everyone",
+   "say": [
+    "One year later, everyone washes everything.",
+    "Even rocks."
+   ],
+   "place": "city"
+  },
+  {
+   "move": "talk",
+   "say": [
+    "I miss the stink.",
+    "It was ours."
+   ],
+   "who": "mox",
+   "mood": "worried",
+   "voice": "mox"
+  },
+  {
+   "move": "hold",
+   "say": [
+    "The chief washes daily.",
+    "He is very fluffy."
+   ],
+   "who": "gronk",
+   "light": "sunset"
+  },
+  {
+   "move": "arrive",
+   "say": [
+    "Sadly, fluffy clean people smell like dessert."
+   ],
+   "danger": "tigers",
+   "light": "dusk"
+  },
+  {
+   "move": "danger",
+   "say": [
+    "What do we drop to save them?"
+   ],
+   "danger": "tigers",
+   "text": [
+    "WHAT DO WE DROP",
+    "TO SAVE THEM?"
+   ]
+  }
+ ]
+}

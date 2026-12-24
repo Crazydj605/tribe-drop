@@ -1,0 +1,23 @@
+name: Look for a yes or no
+# Only does something while a video waits for Dominic's answer on Telegram.
+on:
+  schedule: [{cron: '47 * * * *'}]
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: day, cancel-in-progress: false}
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - id: w
+        run: python3 -c "import json;print('go='+('yes' if json.load(open('data/state.json')).get('waiting') else 'no'))" >> $GITHUB_OUTPUT
+      - if: steps.w.outputs.go == 'yes'
+        env: {GOOGLE_TOKEN: '${{ secrets.GOOGLE_TOKEN }}', GREG_TG_TOKEN: '${{ secrets.GREG_TG_TOKEN }}', GREG_TG_CHAT: '${{ secrets.GREG_TG_CHAT }}', TREND_URL: '${{ secrets.TREND_URL }}', TREND_KEY: '${{ secrets.TREND_KEY }}'}
+        run: |
+          pip install -q google-api-python-client google-auth requests tzdata
+          python3 lib/tribe.py answers; x=$?; rm -f google-token.json; exit $x
+      - if: steps.w.outputs.go == 'yes'
+        run: bash lib/remember.sh "An answer"

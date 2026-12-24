@@ -41,7 +41,7 @@ def clean(E, before):
     B = []; words = 0; raw = E.get('beats') or []
     if not 9 <= len(raw) <= 13: no.append(f'{len(raw)} beats')
     for i, b in enumerate(raw):
-        m = b.get('move'); say = [str(s).strip() for s in (b.get('say') if isinstance(b.get('say'), list) else [b.get('say') or ''])][:2]; o = dict(move=m, say=say); w = b.get('who')
+        m = b.get('move'); say = [str(s).strip() for s in (b.get('say') if isinstance(b.get('say'), list) else [b.get('say') or ''])]; say = [x for t in say for x in re.findall(r'[^.?!]+[.?!]+', t) or [t]]; say = [x.strip() for x in say]; len(say) > 3 and no.append(f'beat {i}: too many sentences'); o = dict(move=m, say=say); w = b.get('who')
         if (i == 0) != (m == 'fix') or (i == len(raw) - 1) != (m == 'danger') or m not in (*MOVES, 'fix', 'danger'): no.append(f'beat {i} move {m}'); continue
         for s in say:
             if not re.fullmatch(r"[A-Z][A-Za-z ,.'?!]{2,80}[.?!]", s) or BADLINE.search(s) or re.search('next time|subscribe', s, re.I) or len(s.split()) > 13: no.append(f'line "{s[:60]}"')

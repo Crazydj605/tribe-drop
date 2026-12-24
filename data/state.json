@@ -1,0 +1,17 @@
+{
+ "pause": true,
+ "n": 0,
+ "ask": 5,
+ "used": [
+  "ai"
+ ],
+ "sent": {},
+ "waiting": null,
+ "start": {
+  "danger": "tigers",
+  "place": "city",
+  "light": "night",
+  "throne": true
+ },
+ "last": null
+}

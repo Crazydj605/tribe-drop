@@ -1,0 +1,400 @@
+{
+ "object": {
+  "name": "a skateboard",
+  "size": 1.2,
+  "top": 0.52,
+  "face": [
+   500.0,
+   485.0,
+   0.9
+  ],
+  "shapes": [
+   {
+    "t": "box",
+    "c": "#9aa4ad",
+    "x": 190.0,
+    "y": 610.0,
+    "W": 150.0,
+    "H": 100.0,
+    "r": 20.0
+   },
+   {
+    "t": "box",
+    "c": "#9aa4ad",
+    "x": 660.0,
+    "y": 610.0,
+    "W": 150.0,
+    "H": 100.0,
+    "r": 20.0
+   },
+   {
+    "t": "line",
+    "c": "#6f7a85",
+    "w": 45.0,
+    "p": [
+     [
+      180.0,
+      725.0
+     ],
+     [
+      350.0,
+      725.0
+     ]
+    ]
+   },
+   {
+    "t": "line",
+    "c": "#6f7a85",
+    "w": 45.0,
+    "p": [
+     [
+      650.0,
+      725.0
+     ],
+     [
+      820.0,
+      725.0
+     ]
+    ]
+   },
+   {
+    "t": "poly",
+    "c": "#e8473f",
+    "p": [
+     [
+      20.0,
+      310.0
+     ],
+     [
+      90.0,
+      290.0
+     ],
+     [
+      220.0,
+      430.0
+     ],
+     [
+      780.0,
+      430.0
+     ],
+     [
+      910.0,
+      290.0
+     ],
+     [
+      980.0,
+      310.0
+     ],
+     [
+      950.0,
+      430.0
+     ],
+     [
+      820.0,
+      620.0
+     ],
+     [
+      180.0,
+      620.0
+     ],
+     [
+      50.0,
+      430.0
+     ]
+    ]
+   },
+   {
+    "t": "poly",
+    "c": "#33343d",
+    "p": [
+     [
+      30.0,
+      305.0
+     ],
+     [
+      88.0,
+      292.0
+     ],
+     [
+      220.0,
+      430.0
+     ],
+     [
+      780.0,
+      430.0
+     ],
+     [
+      912.0,
+      292.0
+     ],
+     [
+      970.0,
+      305.0
+     ],
+     [
+      800.0,
+      475.0
+     ],
+     [
+      200.0,
+      475.0
+     ]
+    ]
+   },
+   {
+    "t": "box",
+    "c": "#ffd23f",
+    "x": 200.0,
+    "y": 540.0,
+    "W": 600.0,
+    "H": 40.0,
+    "r": 18.0,
+    "ink": 0
+   },
+   {
+    "t": "poly",
+    "c": "#38b6ff",
+    "p": [
+     [
+      250.0,
+      495.0
+     ],
+     [
+      330.0,
+      495.0
+     ],
+     [
+      270.0,
+      610.0
+     ],
+     [
+      190.0,
+      610.0
+     ]
+    ],
+    "ink": 0
+   },
+   {
+    "t": "poly",
+    "c": "#38b6ff",
+    "p": [
+     [
+      730.0,
+      495.0
+     ],
+     [
+      810.0,
+      495.0
+     ],
+     [
+      750.0,
+      610.0
+     ],
+     [
+      670.0,
+      610.0
+     ]
+    ],
+    "ink": 0
+   },
+   {
+    "t": "oval",
+    "c": "#7ed957",
+    "x": 265.0,
+    "y": 820.0,
+    "rx": 135.0,
+    "ry": 135.0,
+    "r": 0.0
+   },
+   {
+    "t": "oval",
+    "c": "#7ed957",
+    "x": 735.0,
+    "y": 820.0,
+    "rx": 135.0,
+    "ry": 135.0,
+    "r": 0.0
+   },
+   {
+    "t": "oval",
+    "c": "#ffffff",
+    "x": 265.0,
+    "y": 820.0,
+    "rx": 55.0,
+    "ry": 55.0,
+    "r": 0.0
+   },
+   {
+    "t": "oval",
+    "c": "#ffffff",
+    "x": 735.0,
+    "y": 820.0,
+    "rx": 55.0,
+    "ry": 55.0,
+    "r": 0.0
+   },
+   {
+    "t": "oval",
+    "c": "#33343d",
+    "x": 265.0,
+    "y": 820.0,
+    "rx": 18.0,
+    "ry": 18.0,
+    "r": 0.0,
+    "ink": 0
+   },
+   {
+    "t": "oval",
+    "c": "#33343d",
+    "x": 735.0,
+    "y": 820.0,
+    "rx": 18.0,
+    "ry": 18.0,
+    "r": 0.0,
+    "ink": 0
+   },
+   {
+    "t": "line",
+    "c": "#d4ffc2",
+    "w": 18.0,
+    "p": [
+     [
+      175.0,
+      775.0
+     ],
+     [
+      210.0,
+      725.0
+     ],
+     [
+      260.0,
+      712.0
+     ]
+    ],
+    "ink": 0
+   },
+   {
+    "t": "line",
+    "c": "#d4ffc2",
+    "w": 18.0,
+    "p": [
+     [
+      645.0,
+      775.0
+     ],
+     [
+      680.0,
+      725.0
+     ],
+     [
+      730.0,
+      712.0
+     ]
+    ],
+    "ink": 0
+   }
+  ]
+ },
+ "beats": [
+  {
+   "move": "fix",
+   "say": [
+    "It lands right on top of the problem."
+   ],
+   "how": "squash"
+  },
+  {
+   "move": "talk",
+   "say": [
+    "That is a very short table."
+   ],
+   "who": "mox",
+   "mood": "happy",
+   "voice": "mox",
+   "place": "camp",
+   "light": "day"
+  },
+  {
+   "move": "poke",
+   "say": [
+    "Gronk pokes it and it leaves.",
+    "He takes that personally."
+   ],
+   "who": "gronk"
+  },
+  {
+   "move": "ride",
+   "say": [
+    "Pip steps on it by accident.",
+    "We will miss him."
+   ],
+   "who": "pip"
+  },
+  {
+   "move": "hold",
+   "say": [
+    "Gronk names it his fast son."
+   ],
+   "who": "gronk"
+  },
+  {
+   "move": "everyone",
+   "say": [
+    "One year later, babies have wheels."
+   ],
+   "place": "city"
+  },
+  {
+   "move": "lazy",
+   "say": [
+    "Legs are just decoration now."
+   ]
+  },
+  {
+   "move": "talk",
+   "say": [
+    "Nobody knows how to stop."
+   ],
+   "who": "mox",
+   "mood": "worried",
+   "voice": "mox"
+  },
+  {
+   "move": "fly",
+   "say": [
+    "The hill ends.",
+    "Gronk keeps going."
+   ],
+   "who": "gronk",
+   "place": "hill",
+   "light": "sunset"
+  },
+  {
+   "move": "land",
+   "say": [
+    "He lands on something huge and asleep."
+   ],
+   "who": "gronk"
+  },
+  {
+   "move": "arrive",
+   "say": [
+    "It brought its whole hairy family."
+   ],
+   "danger": "mammoths",
+   "light": "dusk"
+  },
+  {
+   "move": "danger",
+   "say": [
+    "What do we drop on these mammoths?"
+   ],
+   "danger": "mammoths",
+   "text": [
+    "WHAT DO WE DROP",
+    "ON THE MAMMOTHS?"
+   ],
+   "light": "night"
+  }
+ ]
+}
