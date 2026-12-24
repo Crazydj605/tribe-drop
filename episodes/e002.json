@@ -1,0 +1,299 @@
+{
+ "id": "e002",
+ "comment": {
+  "kind": "top",
+  "user": "@testviewer",
+  "text": "give them a trampoline",
+  "likes": 12
+ },
+ "object": {
+  "name": "a trampoline",
+  "size": 1.9,
+  "top": 0.34,
+  "face": [
+   500,
+   640,
+   0.8
+  ],
+  "shapes": [
+   {
+    "t": "line",
+    "p": [
+     [
+      190,
+      640
+     ],
+     [
+      130,
+      955
+     ]
+    ],
+    "c": "#8fa3b8",
+    "w": 30
+   },
+   {
+    "t": "line",
+    "p": [
+     [
+      810,
+      640
+     ],
+     [
+      870,
+      955
+     ]
+    ],
+    "c": "#8fa3b8",
+    "w": 30
+   },
+   {
+    "t": "line",
+    "p": [
+     [
+      380,
+      700
+     ],
+     [
+      350,
+      955
+     ]
+    ],
+    "c": "#b9c8d8",
+    "w": 30
+   },
+   {
+    "t": "line",
+    "p": [
+     [
+      620,
+      700
+     ],
+     [
+      650,
+      955
+     ]
+    ],
+    "c": "#b9c8d8",
+    "w": 30
+   },
+   {
+    "t": "oval",
+    "x": 500,
+    "y": 640,
+    "rx": 440,
+    "ry": 112,
+    "c": "#2f7fe0"
+   },
+   {
+    "t": "oval",
+    "x": 500,
+    "y": 622,
+    "rx": 440,
+    "ry": 108,
+    "c": "#4aa3ff"
+   },
+   {
+    "t": "oval",
+    "x": 500,
+    "y": 622,
+    "rx": 340,
+    "ry": 76,
+    "c": "#2a2436"
+   },
+   {
+    "t": "oval",
+    "x": 440,
+    "y": 606,
+    "rx": 170,
+    "ry": 26,
+    "c": "#4a4260",
+    "ink": 0
+   },
+   {
+    "t": "line",
+    "p": [
+     [
+      160,
+      622
+     ],
+     [
+      115,
+      600
+     ]
+    ],
+    "c": "#ffffff",
+    "w": 8,
+    "ink": 0
+   },
+   {
+    "t": "line",
+    "p": [
+     [
+      840,
+      622
+     ],
+     [
+      885,
+      600
+     ]
+    ],
+    "c": "#ffffff",
+    "w": 8,
+    "ink": 0
+   },
+   {
+    "t": "line",
+    "p": [
+     [
+      500,
+      698
+     ],
+     [
+      500,
+      726
+     ]
+    ],
+    "c": "#ffffff",
+    "w": 8,
+    "ink": 0
+   },
+   {
+    "t": "line",
+    "p": [
+     [
+      300,
+      684
+     ],
+     [
+      280,
+      712
+     ]
+    ],
+    "c": "#ffffff",
+    "w": 8,
+    "ink": 0
+   },
+   {
+    "t": "line",
+    "p": [
+     [
+      700,
+      684
+     ],
+     [
+      720,
+      712
+     ]
+    ],
+    "c": "#ffffff",
+    "w": 8,
+    "ink": 0
+   }
+  ]
+ },
+ "start": {
+  "danger": "tigers",
+  "place": "city",
+  "light": "night",
+  "throne": true
+ },
+ "beats": [
+  {
+   "move": "open",
+   "say": [
+    "This was the top comment on the last video."
+   ]
+  },
+  {
+   "move": "fix",
+   "how": "bounce",
+   "say": [
+    "The tigers jump. And they keep going."
+   ]
+  },
+  {
+   "move": "stare",
+   "place": "camp",
+   "light": "day",
+   "say": [
+    "Nobody knows what it is."
+   ]
+  },
+  {
+   "move": "poke",
+   "who": "gronk",
+   "say": [
+    "So the chief pokes it.",
+    "It pokes back."
+   ]
+  },
+  {
+   "move": "bounce",
+   "who": "all",
+   "say": [
+    "By lunch, nobody walks anymore."
+   ]
+  },
+  {
+   "move": "worship",
+   "say": [
+    "So they make it the new chief."
+   ]
+  },
+  {
+   "move": "everyone",
+   "place": "city",
+   "light": "sunset",
+   "say": [
+    "One year later, every house has one."
+   ]
+  },
+  {
+   "move": "fly",
+   "who": "pip",
+   "place": "hill",
+   "light": "day",
+   "say": [
+    "Pip wants to see how high it goes."
+   ]
+  },
+  {
+   "move": "talk",
+   "who": "mox",
+   "place": "camp",
+   "light": "dusk",
+   "say": [
+    "He's still going up."
+   ],
+   "voice": "mox"
+  },
+  {
+   "move": "land",
+   "who": "pip",
+   "light": "day",
+   "say": [
+    "The next day, he lands."
+   ]
+  },
+  {
+   "move": "arrive",
+   "danger": "mammoths",
+   "say": [
+    "But bouncing is loud.",
+    "And something heard them."
+   ],
+   "light": "dusk"
+  },
+  {
+   "move": "danger",
+   "danger": "mammoths",
+   "say": [
+    "What do we drop to save them?"
+   ],
+   "text": [
+    "WHAT DO WE DROP",
+    "TO SAVE THEM?"
+   ]
+  }
+ ]
+}

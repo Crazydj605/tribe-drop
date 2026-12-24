@@ -1,0 +1,65 @@
+name: Make a video
+# Only by hand for now. It never runs for other people's changes, and nothing here can post.
+on:
+  workflow_dispatch:
+    inputs: {id: {description: 'episode', default: 'e002', type: string}}
+permissions: {contents: read}
+concurrency: {group: make, cancel-in-progress: false}
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env: {ID: '${{ inputs.id }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - run: '[[ "$ID" =~ ^[a-z][0-9]{3,5}$ ]]'
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12', cache: pip, cache-dependency-path: requirements-voice.txt}
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/huggingface, key: voices-1}
+      - uses: actions/cache@v4
+        with: {path: out/lines, key: 'lines-${{ github.run_id }}', restore-keys: lines-}
+      - run: pip install -q -r requirements-voice.txt --extra-index-url https://download.pytorch.org/whl/cpu
+      - run: python lib/say.py "$ID" 3
+      - uses: actions/upload-artifact@v4
+        with: {name: voice, path: "out/${{ inputs.id }}\nout/${{ inputs.id }}.voice.json", retention-days: 3}
+  draw:
+    needs: voice
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy: {fail-fast: true, matrix: {part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]}}
+    env: {ID: '${{ inputs.id }}', NO_GPU: '1'}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: voice, path: out}
+      - uses: actions/cache@v4
+        with: {path: "node_modules\n~/.cache/ms-playwright", key: "draw-${{ hashFiles('package-lock.json') }}"}
+      - run: |
+          [ -d node_modules/three ] || npm ci --silent
+          npx playwright install --with-deps chromium-headless-shell > /dev/null
+          which ffmpeg > /dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null)
+      - run: node render.mjs "$ID" --part ${{ matrix.part }} 12
+      - uses: actions/upload-artifact@v4
+        with: {name: 'part-${{ matrix.part }}', path: "out/part*.mp4\nout/*.events.json", retention-days: 1}
+  finish:
+    needs: draw
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env: {ID: '${{ inputs.id }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: voice, path: out}
+      - uses: actions/download-artifact@v4
+        with: {pattern: part-*, path: out, merge-multiple: true}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: |
+          pip install -q numpy soundfile faster-whisper
+          which ffmpeg > /dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null)
+          cd out && ls part*.mp4 | sed "s/.*/file '&'/" > parts.txt && ffmpeg -v error -y -f concat -i parts.txt -c copy $ID.silent.mp4 && cd ..
+          python lib/mix.py "$ID" && bash lib/join.sh "$ID"
+      - uses: actions/upload-artifact@v4
+        with: {name: video, path: 'out/${{ inputs.id }}.mp4', retention-days: 7}
+      - run: python lib/check.py "$ID"

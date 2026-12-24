@@ -1,0 +1,5 @@
+qwen-tts==0.1.1
+torch==2.8.0+cpu
+torchaudio==2.8.0+cpu
+faster-whisper==1.2.1
+soundfile
