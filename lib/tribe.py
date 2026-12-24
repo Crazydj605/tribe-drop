@@ -56,8 +56,8 @@ def plan():
     else: E = spare(id, s)
     if not E: tell('Tribe Drop: no comments and no spare videos left. Open Claude and say "write more Tribe Drop spares".'); return go('no spares left')
     f.write_text(json.dumps(E, indent=1, ensure_ascii=False), encoding='utf8'); print(E['title']); out(id=id)
-def slot(s):
-    t = now() + dt.timedelta(minutes=20); d = t.date()
+def slot(s, wait=20):
+    t = now() + dt.timedelta(minutes=wait); d = t.date()
     for k in range(3):
         for h, m in TIMES:
             x = dt.datetime(d.year, d.month, d.day, h, m, tzinfo=NY) + dt.timedelta(days=k)
@@ -83,7 +83,7 @@ def answers():
     if not a: return print('no answer yet for', W['id'])
     from youtube import service; yt = service()
     if a == 'yes':
-        at = slot(s); yt.videos().update(part='status', body={'id': W['youtube'], 'status': {'privacyStatus': 'private', 'publishAt': at.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'selfDeclaredMadeForKids': False}}).execute(); s['last'] = dict(id=W['id'], youtube=W['youtube'], at=at.isoformat()); s['ask'] = max(0, s['ask'] - 1); s['waiting'] = None; save(s); tell(f"{W['id']} goes out {at:%a %I:%M %p}." + ('' if s['ask'] else ' From now on they go out without asking.'))
+        at = slot(s, 5); yt.videos().update(part='status', body={'id': W['youtube'], 'status': {'privacyStatus': 'private', 'publishAt': at.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'selfDeclaredMadeForKids': False}}).execute(); s['last'] = dict(id=W['id'], youtube=W['youtube'], at=at.isoformat()); s['ask'] = max(0, s['ask'] - 1); s['waiting'] = None; save(s); tell(f"{W['id']} goes out {at:%a %I:%M %p}." + ('' if s['ask'] else ' From now on they go out without asking.'))
     else:                                                                     # thrown out: the story goes back, the object may be used again; it stays private on YouTube
         b = W['before']; keep = {**b, 'waiting': None, 'sent': s['sent'], 'n': s['n']}; save(keep); tell(f"{W['id']} is out. It stays private. I make a new one from the same comments next time.")
 def check():

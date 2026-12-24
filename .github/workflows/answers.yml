@@ -1,7 +1,7 @@
 name: Look for a yes or no
 # Only does something while a video waits for Dominic's answer on Telegram.
 on:
-  schedule: [{cron: '47 * * * *'}]
+  schedule: [{cron: '4,19,34,49 * * * *'}]
   workflow_dispatch:
 permissions: {contents: write}
 concurrency: {group: day, cancel-in-progress: false}
