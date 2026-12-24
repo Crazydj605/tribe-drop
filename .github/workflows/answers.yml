@@ -18,6 +18,7 @@ jobs:
         env: {GOOGLE_TOKEN: '${{ secrets.GOOGLE_TOKEN }}', GREG_TG_TOKEN: '${{ secrets.GREG_TG_TOKEN }}', GREG_TG_CHAT: '${{ secrets.GREG_TG_CHAT }}', TREND_URL: '${{ secrets.TREND_URL }}', TREND_KEY: '${{ secrets.TREND_KEY }}'}
         run: |
           pip install -q google-api-python-client google-auth requests tzdata
-          python3 lib/tribe.py answers; x=$?; rm -f google-token.json; exit $x
+          python3 lib/tribe.py answers && x=0 || x=$?
+          rm -f google-token.json; exit $x
       - if: steps.w.outputs.go == 'yes'
         run: bash lib/remember.sh "An answer"

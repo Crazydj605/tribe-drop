@@ -84,4 +84,12 @@ def answers():
         at = slot(s); yt.videos().update(part='status', body={'id': W['youtube'], 'status': {'privacyStatus': 'private', 'publishAt': at.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'selfDeclaredMadeForKids': False}}).execute(); s['last'] = dict(id=W['id'], youtube=W['youtube'], at=at.isoformat()); s['ask'] = max(0, s['ask'] - 1); s['waiting'] = None; save(s); tell(f"{W['id']} goes out {at:%a %I:%M %p}." + ('' if s['ask'] else ' From now on they go out without asking.'))
     else:                                                                     # thrown out: the story goes back, the object may be used again; it stays private on YouTube
         b = W['before']; keep = {**b, 'waiting': None, 'sent': s['sent'], 'n': s['n']}; save(keep); tell(f"{W['id']} is out. It stays private. I make a new one from the same comments next time.")
-if __name__ == '__main__': c = sys.argv[1]; post(sys.argv[2]) if c == 'post' else tell(' '.join(sys.argv[2:])) if c == 'tell' else dict(plan=plan, answers=answers)[c]()
+def check():
+    """does everything answer? Posts nothing."""
+    from youtube import service, CHANNEL; yt = service(); v = yt.playlistItems().list(part='contentDetails', playlistId='UU' + CHANNEL[2:], maxResults=5).execute()['items']; n = 0
+    for x in v:
+        try: n += len(yt.commentThreads().list(part='snippet', videoId=x['contentDetails']['videoId'], maxResults=20).execute().get('items', []))
+        except Exception as e: print('comments on one video:', type(e).__name__, str(e)[-160:])
+    print('youtube ok, looked at', len(v), 'videos and', n, 'comments')
+    C = [dict(user='@test', text='give them an umbrella', likes=3, top=True)]; E = w.write('e999', dict(danger='tigers', place='city', light='night'), C, []); print('claude ok:', E['title'], len(E['object']['shapes']), 'shapes') if E else sys.exit('claude gave nothing usable')
+if __name__ == '__main__': c = sys.argv[1]; post(sys.argv[2]) if c == 'post' else tell(' '.join(sys.argv[2:])) if c == 'tell' else dict(plan=plan, answers=answers, check=check)[c]()
