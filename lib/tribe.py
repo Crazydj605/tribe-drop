@@ -40,7 +40,7 @@ def plan():
     if not L: return go('the first video is not out yet')
     due = dt.datetime.fromisoformat(L['at'])
     if due > now(): return go('the last video is not public yet')
-    if (now() - due).total_seconds() < 6 * 3600 and not os.environ.get('FORCE'): return go('the last video needs more time for comments')
+    if (now() - due).total_seconds() < 5 * 3600 and not os.environ.get('FORCE'): return go('the last video needs more time for comments')
     from youtube import service, CHANNEL; id = f"e{s['n'] + 1:03d}"; f = root / f'episodes/{id}.json'
     if f.exists():                                                            # written before, but making it failed: try the same one again, no second Claude request
         s.setdefault('tries', {})[id] = s.get('tries', {}).get(id, 0) + 1
