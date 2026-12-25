@@ -1,23 +1,24 @@
 {
  "pause": false,
- "n": 1,
+ "n": 2,
  "ask": 0,
  "used": [
-  "ai"
+  "ai",
+  "a book"
  ],
  "sent": {
-  "e001": "djYrsGoqi14"
+  "e001": "djYrsGoqi14",
+  "e002": "D7IZBG6aLys"
  },
  "waiting": null,
  "start": {
-  "danger": "tigers",
-  "place": "city",
-  "light": "night",
-  "throne": true
+  "danger": "mammoths",
+  "place": "camp",
+  "light": "night"
  },
  "last": {
-  "id": "e001",
-  "youtube": "djYrsGoqi14",
-  "at": "2026-12-24T19:00:00-05:00"
+  "id": "e002",
+  "youtube": "D7IZBG6aLys",
+  "at": "2026-12-25T19:00:00-05:00"
  }
 }
