@@ -1,1 +1,40 @@
-{"id": "e001", "title": "What if an early tribe got AI?"}
+{
+ "id": "e001",
+ "title": "What if an early tribe got AI?",
+ "moves": [
+  "poke",
+  "smash",
+  "everyone",
+  "dark"
+ ],
+ "lines": [
+  "What if an early tribe got AI?",
+  "Nobody wants to touch it.",
+  "So they all pick Pip.",
+  "He pokes it.",
+  "Once.",
+  "The chief tries to kill it.",
+  "The club loses.",
+  "Then it says something weird.",
+  "Every tribe before this one gets eaten right here.",
+  "This one has an alarm.",
+  "So now, they ask it everything.",
+  "Where's the food?",
+  "How do we build a wall?",
+  "How do we win?",
+  "One year later, nobody is hungry.",
+  "Ten years later, they have a city.",
+  "And nobody has had to think in ten years.",
+  "The walls are still there.",
+  "The light isn't.",
+  "And the tigers never left.",
+  "What do we drop to save them?",
+  "Hello!",
+  "Do not turn around.",
+  "Alarm on.",
+  "Yes.",
+  "Battery low.",
+  "Am I hungry?",
+  "What's... a battery?"
+ ]
+}

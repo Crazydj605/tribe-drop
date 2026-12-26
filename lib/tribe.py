@@ -32,7 +32,8 @@ def spare(id, s):
     for f in sorted((root / 'spare').glob('*.json')):
         E = json.loads(f.read_text(encoding='utf8'))
         if E['object']['name'] in s['used'] or E['beats'][-1]['danger'] == s['start']['danger']: continue
-        return w.episode(id, s['start'], dict(kind='none'), E['object'], E['beats'])
+        for b in E['beats']: b.get('place') == 'camp' and b.update(place=s['start']['place'])           # stay where the last one ended
+        E['beats'][1].pop('light', None); return w.episode(id, s['start'], dict(kind='none'), E['object'], E['beats'])
 def plan():
     s = load(); L = s.get('last'); go = lambda why: (print('nothing to make:', why), out(id=''))
     if s.get('pause'): return go('paused')

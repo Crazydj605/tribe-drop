@@ -391,108 +391,110 @@
    "move": "open",
    "say": [
     "This was the top comment on the last video."
-   ]
+   ],
+   "unlit": 1,
+   "place": "city"
   },
   {
    "move": "fix",
+   "how": "squash",
    "say": [
-    "A huge book lands.",
+    "A giant book lands.",
     "The tigers are now bookmarks."
    ],
-   "how": "squash"
+   "unlit": 1,
+   "place": "city"
   },
   {
-   "move": "stare",
+   "move": "worship",
+   "unlit": 1,
    "say": [
-    "Nobody knows how to turn it on."
-   ],
-   "place": "camp",
-   "light": "day"
-  },
-  {
-   "move": "smash",
-   "say": [
-    "So the chief hits it.",
-    "The club loses."
-   ]
-  },
-  {
-   "move": "hold",
-   "say": [
-    "Luma opens it and accidentally learns reading."
-   ],
-   "who": "luma"
-  },
-  {
-   "move": "everyone",
-   "say": [
-    "Soon every cave has its own library."
+    "They put it on the throne and ask for food.",
+    "It says nothing."
    ],
    "place": "city"
   },
   {
-   "move": "lazy",
+   "move": "talk",
+   "unlit": 1,
+   "who": "mox",
+   "mood": "worried",
+   "voice": "mox",
    "say": [
-    "Nobody hunts.",
-    "They are on chapter four."
-   ]
+    "You have to read it."
+   ],
+   "place": "city"
+  },
+  {
+   "move": "hold",
+   "who": "luma",
+   "say": [
+    "So Luma reads page one.",
+    "The lights come back on."
+   ],
+   "place": "city"
+  },
+  {
+   "move": "everyone",
+   "light": "day",
+   "say": [
+    "By morning, the whole city is reading.",
+    "Nobody has thought this hard in ten years."
+   ],
+   "place": "city"
   },
   {
    "move": "fight",
-   "say": [
-    "Gronk and Pip fight over spoilers."
-   ],
    "who": [
     "gronk",
     "pip"
-   ]
+   ],
+   "say": [
+    "Then Pip tells the chief how it ends."
+   ],
+   "place": "city"
+  },
+  {
+   "move": "eat",
+   "who": "gronk",
+   "light": "sunset",
+   "say": [
+    "The chief finds the page about food.",
+    "He eats the page."
+   ],
+   "place": "city"
   },
   {
    "move": "talk",
-   "say": [
-    "I liked them better stupid."
-   ],
-   "who": "mox",
-   "mood": "worried",
-   "voice": "mox"
-  },
-  {
-   "move": "talk",
-   "say": [
-    "Great news.",
-    "Mammoths are all extinct."
-   ],
    "who": "pip",
-   "mood": "happy",
+   "mood": "worried",
    "voice": "pip",
-   "place": "camp",
-   "light": "sunset"
-  },
-  {
-   "move": "lazy",
    "say": [
-    "So the lookout takes up poetry."
+    "What did that page say?"
    ],
-   "light": "dusk"
+   "place": "city"
   },
   {
    "move": "arrive",
+   "danger": "mammoths",
+   "light": "dusk",
    "say": [
-    "The mammoths have not read that part."
+    "It said never cook near mammoths."
    ],
-   "danger": "mammoths"
+   "place": "city"
   },
   {
    "move": "danger",
-   "say": [
-    "What do we drop to save them?"
-   ],
    "danger": "mammoths",
+   "light": "night",
+   "say": [
+    "What do we drop to stop them?"
+   ],
    "text": [
     "WHAT DO WE DROP",
-    "TO SAVE THEM?"
+    "TO STOP THEM?"
    ],
-   "light": "night"
+   "place": "city"
   }
  ]
 }

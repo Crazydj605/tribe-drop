@@ -1,5 +1,5 @@
 """Comment in, checked episode out. Comments are written by strangers: they are filtered, Claude gets no tools, and every answer is checked field by field."""
-import json, os, pathlib, re, subprocess, tempfile
+import difflib, json, os, pathlib, re, subprocess, tempfile
 root = pathlib.Path(__file__).resolve().parent.parent
 BAD = re.compile(r"\b(sex\w*|porn\w*|nude\w*|naked|penis|dick\w*|cock|vagina|pussy|boob\w*|tits?|cum|condom\w*|dildo\w*|fuck\w*|shit\w*|bitch\w*|cunt|asshole|nigg\w*|fag\w*|retard\w*|rape\w*|kys|suicid\w*|kill (your|my)self|nazi\w*|hitler|holocaust|kkk|slave\w*|terroris\w*|isis|bomb vest|school shoot\w*|cocaine|heroin|meth|fentanyl|crack|weed|blunt|vape\w*|trump|biden|putin|epstein|diddy|jesus|allah|muhammad|god|bible|quran|israel|palestin\w*|gaza)\b", re.I)
 MOVES = dict(stare=0, poke=1, smash=0, bounce=2, ride=1, hold=1, eat=1, everyone=0, worship=0, fight=2, chase=0, breaks=0, fly=1, land=1, grow=0, lazy=0, talk=1, dark=0, arrive=0); WHO = ('gronk', 'pip', 'luma', 'mox'); DANGERS = ('tigers', 'mammoths', 'giant', 'swarm', 'army'); PLACES = ('camp', 'city', 'hill', 'wall'); LIGHTS = ('day', 'sunset', 'dusk', 'night')
@@ -17,16 +17,38 @@ BEATS: 10 to 12, in this order: first fix, last danger, the rest between. Each: 
 fix: the object just fell from the sky and saves them from the danger given below. "how": squash (lands on it), bounce (throws it away), scare (scares it off) or love (the danger loves it). Say what we see, in one or two short sentences.
 Moves, "who" where asked: stare (they look at it, suspicious). poke who (pokes it, gets thrown away). smash (the chief hits it, his club breaks). bounce who:"all" or name (jump on it). ride who (rides it, others run after). hold who (holds it up proudly). eat who. everyone (a whole crowd, everybody has one). worship (they bow to it). fight who:[a,b] (pull at it). chase (it is alive and chases them). breaks (shakes, explodes, it is GONE after this, so only use it late and never before a beat that needs the object, except swarm or everyone when many come out). fly who (shoots up into the sky; "with": true only when the thing itself flies or rolls off with them, like a jetpack or a skateboard; leave it out when it stays on the ground, like a trampoline or a toaster). land who (falls back down, only after fly). grow (gets bigger three times, then alive). lazy (they lie around, do nothing). talk who + "mood":"happy" or "worried" (that person stands close and speaks, one short line; "voice":"pip" or "mox" only when that person is who). dark (the light goes out, eyes appear). arrive danger (something big comes from behind, they do not see it).
 danger: the LAST beat, they get attacked and time freezes. "danger": one of tigers, mammoths, giant (the object itself, huge and angry), swarm (many angry copies of it), army (another tribe). Not the same danger as at the start. "say" is one short question, like "What do we drop to save them?", "text" is the same question in capitals split in two parts of at most 17 letters.
-Optional on any beat: "place": camp, city, hill or wall, "light": day, sunset, dusk or night. They stay until changed. Start in camp by day after fix, a jump in time may show the city, end at dusk or night.
-STORY: real cause and effect, every beat follows from the one before. First careful, then they love it, then it gets out of hand because of what this object really does, then the danger comes BECAUSE of it. At least one twist nobody expects and one dry line by mox.
+Optional on any beat: "place": camp, city, hill or wall, "light": day, sunset, dusk or night. They stay until changed. After fix we are still in the SAME place at the SAME moment as the end of the last episode (given below): the first two beats after fix have no "place" and no "light". Later time may pass. End at dusk or night.
+STORY: this is one long story. You get the lines of the last episodes. Take off exactly where the last one ended: same place, same night, and the tribe still has and remembers what happened there. The first beat after fix is what they do with the object right there, because of the trouble they were just in. Use something from the last episode in one line, but so that a new viewer still understands everything. Never start over, never act as if they are seeing a thing from the future for the first time.
+The story must be a NEW one: do not follow the order of the last episodes (not again: they stare, somebody pokes it, the chief hits it, everybody has one, they get lazy, danger). Start the middle with another move than the last episodes did, and never repeat or lightly change one of their lines or jokes. Real cause and effect: every beat follows from the one before and from what this object really does, and the danger comes BECAUSE of it. At least one twist nobody expects and one dry line by mox.
 WORDS: present tense, spoken, simple, 3 to 9 words a sentence. 65 to 95 words in the whole episode. Specific and dumb-funny, never explain the joke, never sound like an advert or a lesson. No swearing, no "next time", no numbers as digits, no brand names, no dashes. Every sentence must sound finished alone. The picture shows the action, so the words add the funny part: never just describe ("Luma holds up the box" is bad, "Luma calls it her child" is good). Two talk beats at most.
-A GOOD ONE (trampoline, tigers at the start): "The tigers jump. And they keep going." / "Nobody knows what it is." / "So the chief pokes it. It pokes back." / "By lunch, nobody walks anymore." / "So they make it the new chief." / "One year later, every house has one." / "Pip wants to see how high it goes." / mox: "He's still going up." / "The next day, he lands." / "But bouncing is loud. And something heard them." / "What do we drop to save them?" Never reuse these lines."""
+A GOOD ONE (a book; the last one ended in a dark city, tigers jumping, after ten years of asking an AI everything): "A giant book lands. The tigers are now bookmarks." / worship: "They put it on the throne and ask for food. It says nothing." / mox: "You have to read it." / hold: "So Luma reads page one. The lights come back on." / everyone: "By morning, the whole city is reading. Nobody has thought this hard in ten years." / eat: "The chief finds the page about food. He eats the page." / pip: "What did that page say?" / arrive: "It said never cook near mammoths." / "What do we drop to stop them?" Never reuse these lines."""
 def ask(prompt, model='sonnet', timeout=600):
     env = {k: v for k, v in os.environ.items() if not k.startswith(('CLAUDECODE', 'CLAUDE_CODE_ENTRY', 'GOOGLE', 'GREG', 'GH_', 'GITHUB_TOKEN', 'ANTHROPIC_API_KEY'))}; exe = __import__('shutil').which('claude') or 'claude'
     with tempfile.TemporaryDirectory() as d: r = subprocess.run([exe, '-p', '--model', model, '--output-format', 'json', '--tools', '', '--strict-mcp-config', '--setting-sources', '', '--disable-slash-commands', '--no-session-persistence', '--system-prompt', RULES], input=prompt, capture_output=True, text=True, encoding='utf8', cwd=d, env=env, timeout=timeout)
     if r.returncode: raise RuntimeError('claude did not answer: ' + (r.stdout or r.stderr)[-300:])
     j = json.loads(r.stdout); u = j.get('usage', {}); print('claude used', u.get('input_tokens', 0) + u.get('cache_creation_input_tokens', 0) + u.get('cache_read_input_tokens', 0), 'in', u.get('output_tokens'), 'out', round(j.get('duration_ms', 0) / 1000), 's'); t = j['result']; (root / 'out').mkdir(exist_ok=True); (root / 'out/claude.txt').write_text(t, encoding='utf8'); return json.loads(t[t.index('{'):t.rindex('}') + 1])
-def clean(E, before):
+def history(id, n=3):
+    """the last real episodes, oldest first: [{'object', 'lines', 'moves'}]"""
+    H = []
+    for f in sorted((root / 'episodes').glob('e*.json')):
+        if not re.fullmatch(r'e\d{3,5}', f.stem) or int(f.stem[1:]) >= int(id[1:]): continue
+        e = json.loads(f.read_text(encoding='utf8')); b = [x for x in e.get('beats', []) if x['move'] != 'open']; H.append(dict(object=(e.get('object') or {}).get('name', e['title']), lines=[s for x in b for s in x['say']] or e.get('lines', []), moves=[x['move'] for x in b if x['move'] not in ('fix', 'danger', 'arrive')] or e.get('moves', [])))
+    return H[-n:]
+def repeats(B, H):
+    """what this episode takes over from the last ones"""
+    no = []; norm = lambda s: re.sub(r'[^a-z ]', '', s.lower()); mid = [b['move'] for b in B if b['move'] not in ('fix', 'danger', 'arrive')]
+    old = [norm(s) for h in H for s in h['lines'] if not s.endswith('them?')]
+    for b in B[:-1]:
+        for s in b['say']:
+            q = norm(s); hit = next((o for o in old if len(q.split()) > 2 and difflib.SequenceMatcher(None, q, o).ratio() > .82), None); hit and no.append(f'line "{s}" was in an earlier episode')
+    for h in H[-2:]:
+        if mid and h['moves'] and mid[0] == h['moves'][0]: no.append(f'the last episodes already started the middle with {mid[0]}, start with another move')
+        m = h['moves']; L = [[0] * (len(m) + 1) for _ in range(len(mid) + 1)]
+        for i, a in enumerate(mid):
+            for j, c in enumerate(m): L[i + 1][j + 1] = L[i][j] + 1 if a == c else max(L[i][j + 1], L[i + 1][j])
+        if L[-1][-1] > 4: no.append('the moves come in nearly the same order as in an earlier episode, build another story')
+    return no
+def clean(E, before, H=()):
     """returns (object, beats) with only known fields, or raises with what is wrong"""
     no = []; num = lambda v, a, b, d: min(b, max(a, float(v))) if isinstance(v, (int, float)) and v == v else d; O = E.get('object') or {}; name = str(O.get('name', '')).strip().lower()
     if not re.fullmatch(r"[a-z][a-z' -]{1,28}", name) or BAD.search(name): no.append('object name')
@@ -61,7 +83,8 @@ def clean(E, before):
             if o['danger'] == before: no.append('same danger as last time')
         for k, ok in (('place', PLACES), ('light', LIGHTS)): b.get(k) in ok and i and o.update({k: b[k]})
         B.append(o)
-    if B and len(B) > 1: B[1].setdefault('place', 'camp'); B[1].setdefault('light', 'day')
+    for b in B[1:3]: b.pop('place', None); b.pop('light', None)                 # it goes on where the last one ended
+    H and no.extend(repeats(B, H))
     gone = next((i for i, b in enumerate(B) if b['move'] == 'breaks'), 99); any(b['move'] in ('poke', 'smash', 'bounce', 'ride', 'hold', 'eat', 'worship', 'fly', 'grow', 'chase', 'fight') for b in B[gone + 1:]) and no.append('it broke, but it is used again later')
     if sum(b['move'] == 'talk' for b in B) > 2: no.append('too much talking')
     if any((a['move'], a.get('who')) == (b['move'], b.get('who')) for a, b in zip(B, B[1:])): no.append('same move twice in a row')
@@ -71,12 +94,12 @@ def clean(E, before):
 def write(id, start, comments, used):
     """comments: [{user, text, likes, top}] best first. returns an episode or None when nothing worked."""
     if not comments: return None
-    base = json.dumps({'danger at the start': start['danger'] + (' (' + start['object']['name'] + ' from the last episode)' if start.get('object') else ''), 'objects already used, never again': used[-60:], 'comments': [{'n': i, 'text': c['text']} for i, c in enumerate(comments)]}, ensure_ascii=False); more = ''
-    for go in range(2):                                                       # one short request, one more only if the answer was broken
+    H = history(id); base = json.dumps({'where we are at the start': f"{start['place']}, {start['light']}", 'last episodes, oldest first': H, 'danger at the start': start['danger'] + (' (' + start['object']['name'] + ' from the last episode)' if start.get('object') else ''), 'objects already used, never again': used[-60:], 'comments': [{'n': i, 'text': c['text']} for i, c in enumerate(comments)]}, ensure_ascii=False); more = ''
+    for go in range(3):                                                       # one short request, up to two more only if the answer was refused
         try:
             E = ask(base + more)
             if E.get('pick') == -1: return None
-            c = comments[int(E.get('pick', 0))]; obj, beats = clean(E, start['danger'])
+            c = comments[int(E.get('pick', 0))]; obj, beats = clean(E, start['danger'], H)
             if obj['name'] in used: raise ValueError('object was used before')
             return episode(id, start, dict(kind='top' if c.get('top') else 'one', user=c['user'], text=c['text'], likes=c['likes']), obj, beats)
         except (ValueError, KeyError, IndexError, TypeError) as e: print('not good:', e); more = '\nYour last answer was refused: ' + str(e)[:300] + '. Fix that.'
