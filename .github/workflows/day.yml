@@ -1,8 +1,8 @@
 name: Tribe Drop, twice a day
 # Reads the comments of the last video, writes the next one, makes it and books it (11 AM and 7 PM New York).
-# Two starts for each because of summer time: the one that is too early does nothing. data/state.json "pause": true stops everything.
+# Looks every half hour, because GitHub starts jobs hours late or not at all (2026-12-25: 5 hours, no 11 AM video). lib/tribe.py decides if it is time; most looks do nothing. data/state.json "pause": true stops everything.
 on:
-  schedule: [{cron: '17 13 * * *'}, {cron: '17 14 * * *'}, {cron: '17 21 * * *'}, {cron: '17 22 * * *'}]
+  schedule: [{cron: '7,37 * * * *'}]
   workflow_dispatch:
     inputs: {force: {description: 'Do not wait five hours for comments', type: boolean, default: false}, check: {description: 'Only see if Claude and YouTube answer', type: boolean, default: false}}
 permissions: {contents: write}

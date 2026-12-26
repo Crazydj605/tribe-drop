@@ -41,7 +41,12 @@ def plan():
     if not L: return go('the first video is not out yet')
     due = dt.datetime.fromisoformat(L['at'])
     if due > now(): return go('the last video is not public yet')
+    nxt = (slot(s) - now()).total_seconds() / 3600
+    if nxt > 6.5 and not os.environ.get('FORCE'): return go(f'the next posting time is {nxt:.0f} hours away')      # as many comments as possible
     if (now() - due).total_seconds() < 5 * 3600 and not os.environ.get('FORCE'): return go('the last video needs more time for comments')
+    x = slot(s); key = f"{x:%Y-%m-%d} {'am' if x.hour < 18 else 'pm'}"; done = s.get('goes', {}).get(key, 0)
+    if done >= 3 and not os.environ.get('FORCE'): return go('three tries for this time are enough')      # day.yml looks every half hour
+    s['goes'] = {key: done + 1}; save(s)
     from youtube import service, CHANNEL; id = f"e{s['n'] + 1:03d}"; f = root / f'episodes/{id}.json'
     if f.exists():                                                            # written before, but making it failed: try the same one again, no second Claude request
         s.setdefault('tries', {})[id] = s.get('tries', {}).get(id, 0) + 1
@@ -58,7 +63,10 @@ def plan():
     if not E: tell('Tribe Drop: no comments and no spare videos left. Open Claude and say "write more Tribe Drop spares".'); return go('no spares left')
     f.write_text(json.dumps(E, indent=1, ensure_ascii=False), encoding='utf8'); print(E['title']); out(id=id)
 def slot(s, wait=20):
-    t = now() + dt.timedelta(minutes=wait); d = t.date()
+    t = now() + dt.timedelta(minutes=wait); d = t.date(); last = dt.datetime.fromisoformat(s['last']['at']) if s.get('last') else None
+    for h, m in TIMES:                                                        # GitHub started too late (2026-12-25: 5 hours): up to 4 hours after the time it still goes out the same day
+        x = dt.datetime(d.year, d.month, d.day, h, m, tzinfo=NY)
+        if x < t < x + dt.timedelta(hours=4) and last and last < x - dt.timedelta(hours=1): return t.replace(second=0, microsecond=0)
     for k in range(3):
         for h, m in TIMES:
             x = dt.datetime(d.year, d.month, d.day, h, m, tzinfo=NY) + dt.timedelta(days=k)
