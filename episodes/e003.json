@@ -1,0 +1,455 @@
+{
+ "id": "e003",
+ "title": "What if an early tribe got a tub of lard?",
+ "comment": {
+  "kind": "one",
+  "user": "@WyattDinet",
+  "text": "Lard",
+  "likes": 0
+ },
+ "object": {
+  "name": "a tub of lard",
+  "size": 1.6,
+  "top": 0.75,
+  "face": [
+   500.0,
+   450.0,
+   0.9
+  ],
+  "shapes": [
+   {
+    "t": "oval",
+    "c": "#E8DFC0",
+    "x": 500.0,
+    "y": 930.0,
+    "rx": 390.0,
+    "ry": 25.0,
+    "ink": 0
+   },
+   {
+    "t": "blob",
+    "c": "#FFF6D5",
+    "p": [
+     [
+      170.0,
+      420.0
+     ],
+     [
+      220.0,
+      300.0
+     ],
+     [
+      330.0,
+      260.0
+     ],
+     [
+      380.0,
+      170.0
+     ],
+     [
+      470.0,
+      150.0
+     ],
+     [
+      540.0,
+      70.0
+     ],
+     [
+      560.0,
+      160.0
+     ],
+     [
+      660.0,
+      200.0
+     ],
+     [
+      690.0,
+      280.0
+     ],
+     [
+      790.0,
+      310.0
+     ],
+     [
+      840.0,
+      420.0
+     ],
+     [
+      500.0,
+      470.0
+     ]
+    ]
+   },
+   {
+    "t": "poly",
+    "c": "#4FA8D8",
+    "p": [
+     [
+      150.0,
+      400.0
+     ],
+     [
+      850.0,
+      400.0
+     ],
+     [
+      780.0,
+      950.0
+     ],
+     [
+      220.0,
+      950.0
+     ]
+    ]
+   },
+   {
+    "t": "box",
+    "c": "#B9C6CF",
+    "x": 130.0,
+    "y": 380.0,
+    "W": 740.0,
+    "H": 65.0,
+    "r": 30.0
+   },
+   {
+    "t": "box",
+    "c": "#B9C6CF",
+    "x": 205.0,
+    "y": 860.0,
+    "W": 590.0,
+    "H": 55.0,
+    "r": 20.0
+   },
+   {
+    "t": "box",
+    "c": "#FFE27A",
+    "x": 260.0,
+    "y": 560.0,
+    "W": 480.0,
+    "H": 240.0,
+    "r": 30.0
+   },
+   {
+    "t": "line",
+    "c": "#C0392B",
+    "w": 30.0,
+    "p": [
+     [
+      345.0,
+      620.0
+     ],
+     [
+      345.0,
+      735.0
+     ],
+     [
+      405.0,
+      735.0
+     ]
+    ],
+    "ink": 0
+   },
+   {
+    "t": "line",
+    "c": "#C0392B",
+    "w": 30.0,
+    "p": [
+     [
+      420.0,
+      735.0
+     ],
+     [
+      455.0,
+      620.0
+     ],
+     [
+      490.0,
+      735.0
+     ]
+    ],
+    "ink": 0
+   },
+   {
+    "t": "line",
+    "c": "#C0392B",
+    "w": 22.0,
+    "p": [
+     [
+      435.0,
+      695.0
+     ],
+     [
+      475.0,
+      695.0
+     ]
+    ],
+    "ink": 0
+   },
+   {
+    "t": "line",
+    "c": "#C0392B",
+    "w": 28.0,
+    "p": [
+     [
+      520.0,
+      735.0
+     ],
+     [
+      520.0,
+      620.0
+     ],
+     [
+      575.0,
+      630.0
+     ],
+     [
+      575.0,
+      670.0
+     ],
+     [
+      520.0,
+      680.0
+     ],
+     [
+      580.0,
+      735.0
+     ]
+    ],
+    "ink": 0
+   },
+   {
+    "t": "line",
+    "c": "#C0392B",
+    "w": 28.0,
+    "p": [
+     [
+      610.0,
+      620.0
+     ],
+     [
+      610.0,
+      735.0
+     ],
+     [
+      650.0,
+      725.0
+     ],
+     [
+      675.0,
+      678.0
+     ],
+     [
+      650.0,
+      630.0
+     ],
+     [
+      610.0,
+      620.0
+     ]
+    ],
+    "ink": 0
+   },
+   {
+    "t": "blob",
+    "c": "#FFF6D5",
+    "p": [
+     [
+      200.0,
+      440.0
+     ],
+     [
+      310.0,
+      440.0
+     ],
+     [
+      300.0,
+      520.0
+     ],
+     [
+      270.0,
+      570.0
+     ],
+     [
+      240.0,
+      520.0
+     ]
+    ]
+   },
+   {
+    "t": "blob",
+    "c": "#FFF6D5",
+    "p": [
+     [
+      680.0,
+      440.0
+     ],
+     [
+      800.0,
+      440.0
+     ],
+     [
+      780.0,
+      500.0
+     ],
+     [
+      760.0,
+      640.0
+     ],
+     [
+      725.0,
+      650.0
+     ],
+     [
+      720.0,
+      510.0
+     ]
+    ]
+   },
+   {
+    "t": "line",
+    "c": "#E8D9A0",
+    "w": 18.0,
+    "p": [
+     [
+      410.0,
+      220.0
+     ],
+     [
+      470.0,
+      250.0
+     ],
+     [
+      560.0,
+      220.0
+     ]
+    ],
+    "ink": 0
+   },
+   {
+    "t": "oval",
+    "c": "#FFFFFF",
+    "x": 300.0,
+    "y": 330.0,
+    "rx": 50.0,
+    "ry": 22.0,
+    "r": -35.0,
+    "ink": 0
+   },
+   {
+    "t": "line",
+    "c": "#A8DCF5",
+    "w": 22.0,
+    "p": [
+     [
+      195.0,
+      480.0
+     ],
+     [
+      240.0,
+      800.0
+     ]
+    ],
+    "ink": 0
+   }
+  ]
+ },
+ "start": {
+  "danger": "mammoths",
+  "place": "city",
+  "light": "night"
+ },
+ "beats": [
+  {
+   "move": "open",
+   "say": [
+    "Somebody commented this on the last video."
+   ]
+  },
+  {
+   "move": "fix",
+   "say": [
+    "A giant tub of lard lands.",
+    "The mammoths slip right out."
+   ],
+   "how": "bounce"
+  },
+  {
+   "move": "hold",
+   "say": [
+    "Luma thinks it is skin cream."
+   ],
+   "who": "luma"
+  },
+  {
+   "move": "everyone",
+   "say": [
+    "So the whole city rubs it on."
+   ]
+  },
+  {
+   "move": "fight",
+   "say": [
+    "Now Gronk and Pip fight over the last scoop."
+   ],
+   "who": [
+    "gronk",
+    "pip"
+   ],
+   "light": "day"
+  },
+  {
+   "move": "fly",
+   "say": [
+    "Greasy Pip squirts out of Gronk's fist."
+   ],
+   "who": "pip"
+  },
+  {
+   "move": "land",
+   "say": [
+    "He lands on Gronk and slides off twice."
+   ],
+   "who": "pip"
+  },
+  {
+   "move": "talk",
+   "say": [
+    "You are not people.",
+    "You are sausages."
+   ],
+   "who": "mox",
+   "mood": "worried",
+   "voice": "mox"
+  },
+  {
+   "move": "lazy",
+   "say": [
+    "To prove her wrong, they sunbathe."
+   ],
+   "light": "sunset"
+  },
+  {
+   "move": "talk",
+   "say": [
+    "Nobody is cooking!",
+    "So why am I sizzling?"
+   ],
+   "who": "pip",
+   "mood": "worried",
+   "voice": "pip"
+  },
+  {
+   "move": "danger",
+   "say": [
+    "Now the tigers smell dinner.",
+    "What do we drop to save them?"
+   ],
+   "danger": "tigers",
+   "text": [
+    "WHAT DO WE DROP",
+    "TO SAVE THEM?"
+   ],
+   "light": "dusk"
+  }
+ ]
+}

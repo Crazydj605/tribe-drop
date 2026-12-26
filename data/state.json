@@ -1,24 +1,26 @@
 {
  "pause": false,
- "n": 2,
+ "n": 3,
  "ask": 0,
  "used": [
   "ai",
-  "a book"
+  "a book",
+  "a tub of lard"
  ],
  "sent": {
   "e001": "djYrsGoqi14",
-  "e002": "r1plxuLtqh0"
+  "e002": "r1plxuLtqh0",
+  "e003": "FHj3Aova0ps"
  },
  "waiting": null,
  "start": {
-  "danger": "mammoths",
+  "danger": "tigers",
   "place": "city",
-  "light": "night"
+  "light": "dusk"
  },
  "last": {
-  "id": "e002",
-  "youtube": "r1plxuLtqh0",
-  "at": "2026-12-25T19:07:40-05:00"
+  "id": "e003",
+  "youtube": "FHj3Aova0ps",
+  "at": "2026-12-25T23:00:00-05:00"
  }
 }
