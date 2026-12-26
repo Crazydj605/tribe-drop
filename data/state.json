@@ -1,27 +1,29 @@
 {
  "pause": false,
- "n": 3,
+ "n": 4,
  "ask": 0,
  "used": [
   "ai",
   "a book",
-  "a tub of lard"
+  "a tub of lard",
+  "baby oil"
  ],
  "sent": {
   "e001": "djYrsGoqi14",
   "e002": "r1plxuLtqh0",
-  "e003": "FHj3Aova0ps"
+  "e003": "FHj3Aova0ps",
+  "e004": "AKXlHoikOWs"
  },
  "waiting": null,
  "start": {
-  "danger": "tigers",
+  "danger": "army",
   "place": "city",
-  "light": "dusk"
+  "light": "night"
  },
  "last": {
-  "id": "e003",
-  "youtube": "FHj3Aova0ps",
-  "at": "2026-12-25T23:00:00-05:00"
+  "id": "e004",
+  "youtube": "AKXlHoikOWs",
+  "at": "2026-12-26T11:00:00-05:00"
  },
  "goes": {
   "2026-12-26 am": 1
