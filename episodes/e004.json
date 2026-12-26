@@ -1,0 +1,407 @@
+{
+ "id": "e004",
+ "title": "What if an early tribe got baby oil?",
+ "comment": {
+  "kind": "top",
+  "user": "@tenshi797",
+  "text": "Baby oil",
+  "likes": 0
+ },
+ "object": {
+  "name": "baby oil",
+  "size": 1.8,
+  "top": 0.93,
+  "face": [
+   500.0,
+   400.0,
+   1.0
+  ],
+  "shapes": [
+   {
+    "t": "box",
+    "c": "#ffe27a",
+    "x": 270.0,
+    "y": 300.0,
+    "W": 460.0,
+    "H": 655.0,
+    "r": 110.0
+   },
+   {
+    "t": "blob",
+    "c": "#ffe27a",
+    "p": [
+     [
+      285.0,
+      370.0
+     ],
+     [
+      330.0,
+      285.0
+     ],
+     [
+      420.0,
+      240.0
+     ],
+     [
+      580.0,
+      240.0
+     ],
+     [
+      670.0,
+      285.0
+     ],
+     [
+      715.0,
+      370.0
+     ],
+     [
+      500.0,
+      390.0
+     ]
+    ]
+   },
+   {
+    "t": "box",
+    "c": "#fff1b0",
+    "x": 410.0,
+    "y": 180.0,
+    "W": 180.0,
+    "H": 80.0,
+    "r": 15.0
+   },
+   {
+    "t": "box",
+    "c": "#ff8fb8",
+    "x": 375.0,
+    "y": 100.0,
+    "W": 250.0,
+    "H": 110.0,
+    "r": 30.0
+   },
+   {
+    "t": "box",
+    "c": "#ff6fa3",
+    "x": 450.0,
+    "y": 45.0,
+    "W": 100.0,
+    "H": 70.0,
+    "r": 30.0
+   },
+   {
+    "t": "line",
+    "c": "#e0608f",
+    "w": 14.0,
+    "p": [
+     [
+      420.0,
+      120.0
+     ],
+     [
+      420.0,
+      190.0
+     ]
+    ],
+    "ink": 0
+   },
+   {
+    "t": "line",
+    "c": "#e0608f",
+    "w": 14.0,
+    "p": [
+     [
+      470.0,
+      120.0
+     ],
+     [
+      470.0,
+      190.0
+     ]
+    ],
+    "ink": 0
+   },
+   {
+    "t": "line",
+    "c": "#e0608f",
+    "w": 14.0,
+    "p": [
+     [
+      530.0,
+      120.0
+     ],
+     [
+      530.0,
+      190.0
+     ]
+    ],
+    "ink": 0
+   },
+   {
+    "t": "line",
+    "c": "#e0608f",
+    "w": 14.0,
+    "p": [
+     [
+      580.0,
+      120.0
+     ],
+     [
+      580.0,
+      190.0
+     ]
+    ],
+    "ink": 0
+   },
+   {
+    "t": "box",
+    "c": "#8fd6ff",
+    "x": 270.0,
+    "y": 540.0,
+    "W": 460.0,
+    "H": 320.0,
+    "r": 20.0
+   },
+   {
+    "t": "oval",
+    "c": "#ffc9a3",
+    "x": 500.0,
+    "y": 705.0,
+    "rx": 140.0,
+    "ry": 130.0,
+    "r": 0.0
+   },
+   {
+    "t": "line",
+    "c": "#8a4b20",
+    "w": 16.0,
+    "p": [
+     [
+      490.0,
+      580.0
+     ],
+     [
+      520.0,
+      550.0
+     ],
+     [
+      545.0,
+      575.0
+     ],
+     [
+      520.0,
+      595.0
+     ]
+    ],
+    "ink": 0
+   },
+   {
+    "t": "oval",
+    "c": "#222222",
+    "x": 450.0,
+    "y": 685.0,
+    "rx": 18.0,
+    "ry": 24.0,
+    "r": 0.0,
+    "ink": 0
+   },
+   {
+    "t": "oval",
+    "c": "#222222",
+    "x": 550.0,
+    "y": 685.0,
+    "rx": 18.0,
+    "ry": 24.0,
+    "r": 0.0,
+    "ink": 0
+   },
+   {
+    "t": "oval",
+    "c": "#ff8f8f",
+    "x": 405.0,
+    "y": 740.0,
+    "rx": 28.0,
+    "ry": 18.0,
+    "r": 0.0,
+    "ink": 0
+   },
+   {
+    "t": "oval",
+    "c": "#ff8f8f",
+    "x": 595.0,
+    "y": 740.0,
+    "rx": 28.0,
+    "ry": 18.0,
+    "r": 0.0,
+    "ink": 0
+   },
+   {
+    "t": "oval",
+    "c": "#ff5f8a",
+    "x": 500.0,
+    "y": 765.0,
+    "rx": 45.0,
+    "ry": 30.0,
+    "r": 0.0
+   },
+   {
+    "t": "oval",
+    "c": "#ffffff",
+    "x": 500.0,
+    "y": 765.0,
+    "rx": 20.0,
+    "ry": 12.0,
+    "r": 0.0,
+    "ink": 0
+   },
+   {
+    "t": "line",
+    "c": "#ffffff",
+    "w": 26.0,
+    "p": [
+     [
+      320.0,
+      380.0
+     ],
+     [
+      310.0,
+      500.0
+     ]
+    ],
+    "ink": 0
+   },
+   {
+    "t": "line",
+    "c": "#ffffff",
+    "w": 22.0,
+    "p": [
+     [
+      315.0,
+      885.0
+     ],
+     [
+      360.0,
+      925.0
+     ]
+    ],
+    "ink": 0
+   },
+   {
+    "t": "blob",
+    "c": "#ffc93c",
+    "p": [
+     [
+      680.0,
+      340.0
+     ],
+     [
+      715.0,
+      410.0
+     ],
+     [
+      700.0,
+      450.0
+     ],
+     [
+      665.0,
+      445.0
+     ],
+     [
+      655.0,
+      405.0
+     ]
+    ],
+    "ink": 0
+   }
+  ]
+ },
+ "start": {
+  "danger": "tigers",
+  "place": "city",
+  "light": "dusk"
+ },
+ "beats": [
+  {
+   "move": "open",
+   "say": [
+    "This was the top comment on the last video."
+   ]
+  },
+  {
+   "move": "fix",
+   "say": [
+    "Giant baby oil lands.",
+    "One sniff turns the tigers into babies."
+   ],
+   "how": "love"
+  },
+  {
+   "move": "talk",
+   "say": [
+    "My lard sunbath is still frying me!"
+   ],
+   "who": "gronk",
+   "mood": "worried"
+  },
+  {
+   "move": "bounce",
+   "say": [
+    "So he jumps on the cap for oil."
+   ],
+   "who": "gronk"
+  },
+  {
+   "move": "fly",
+   "say": [
+    "It squirts so hard, he blasts off."
+   ],
+   "who": "gronk"
+  },
+  {
+   "move": "land",
+   "say": [
+    "He lands at night, shining like a lamp."
+   ],
+   "who": "gronk",
+   "light": "night"
+  },
+  {
+   "move": "worship",
+   "say": [
+    "They think he is the new sun.",
+    "Mox asks for shade."
+   ]
+  },
+  {
+   "move": "hold",
+   "say": [
+    "Gronk loves this job.",
+    "So he bans bedtime."
+   ],
+   "who": "gronk"
+  },
+  {
+   "move": "stare",
+   "say": [
+    "With no bedtime, the baby tigers start bawling."
+   ]
+  },
+  {
+   "move": "arrive",
+   "say": [
+    "That wakes the tribe next door.",
+    "They come to switch off the sun."
+   ],
+   "danger": "army"
+  },
+  {
+   "move": "danger",
+   "say": [
+    "What do we drop to save Gronk?"
+   ],
+   "danger": "army",
+   "text": [
+    "WHAT DO WE DROP",
+    "TO SAVE GRONK?"
+   ]
+  }
+ ]
+}
