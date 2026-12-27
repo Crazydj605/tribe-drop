@@ -19,7 +19,8 @@
   "an alarm clock",
   "super glue",
   "bubble wrap",
-  "hot sauce"
+  "hot sauce",
+  "stone spears"
  ],
  "comments": [
   "UgwfzLC_AUorVRg3JV54AaABAg",
@@ -28,9 +29,16 @@
   "UgzdVsDYiZ5QbJahABp4AaABAg",
   "UgxOlLIz6jgd4ZK3fch4AaABAg",
   "Ugw4OaoWqzzyDfEZMhR4AaABAg",
-  "UgzlCYpuMZuuSyrrItN4AaABAg"
+  "UgzlCYpuMZuuSyrrItN4AaABAg",
+  "Ugxy6-ztvhGUBsgK9514AaABAg"
  ],
  "queue": [
+  {
+   "id": "e020",
+   "title": "What if an early tribe got stone spears?",
+   "desc": "Lunch turned out to be very good at catching.",
+   "front": true
+  },
   {
    "id": "e017",
    "title": "What if an early tribe got super glue?",
@@ -61,15 +69,14 @@
   "e015": "gQjqCnLrusY",
   "e016": "tKAcuzUzJa0"
  },
- "doing": {
-  "id": "e020",
-  "thing": "stone spears",
-  "comment": "Ugxy6-ztvhGUBsgK9514AaABAg"
- },
+ "doing": null,
  "tries": {
   "2026-12-26": 1
  },
  "fails": {
   "Ugxy6-ztvhGUBsgK9514AaABAg": 1
+ },
+ "made": {
+  "2026-12-26": 1
  }
 }
