@@ -1,0 +1,1 @@
+export default {"kind": "one", "user": "@Togore_MrE", "text": "Okay to stop the elephants give them Stone spears and because this is still a caveman tribe, so they need to learn how to fight. So they can get food", "likes": 0};

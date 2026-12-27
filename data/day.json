@@ -1,6 +1,6 @@
 {
  "pause": false,
- "n": 19,
+ "n": 20,
  "used": [
   "AI",
   "a book",
@@ -32,56 +32,6 @@
  ],
  "queue": [
   {
-   "id": "e005",
-   "title": "What if an early tribe got baby oil?",
-   "desc": "Now nothing can catch them. There is one problem."
-  },
-  {
-   "id": "e006",
-   "title": "What if an early tribe got a pet rock?",
-   "desc": "His name is Kevin. He has never lost a staring contest."
-  },
-  {
-   "id": "e007",
-   "title": "What if an early tribe got a robot vacuum?",
-   "desc": "It only has one job. It is a little too good at it."
-  },
-  {
-   "id": "e008",
-   "title": "What if an early tribe got balloons?",
-   "desc": "Going up is easy. Nobody asked about the other part."
-  },
-  {
-   "id": "e011",
-   "title": "What if an early tribe got a traffic light?",
-   "desc": "Nobody told them what red means. They just know."
-  },
-  {
-   "id": "e012",
-   "title": "What if an early tribe got sunglasses?",
-   "desc": "He turned off the sun. At least, he thinks he did."
-  },
-  {
-   "id": "e013",
-   "title": "What if an early tribe got a vending machine?",
-   "desc": "Pip got in. Getting out costs two dollars."
-  },
-  {
-   "id": "e014",
-   "title": "What if an early tribe got a whoopee cushion?",
-   "desc": "It was the pillow. It was definitely the pillow."
-  },
-  {
-   "id": "e015",
-   "title": "What if an early tribe got a mirror?",
-   "desc": "There is another chief in there. He looks angry."
-  },
-  {
-   "id": "e016",
-   "title": "What if an early tribe got an alarm clock?",
-   "desc": "He killed it. It came back nine minutes later."
-  },
-  {
    "id": "e017",
    "title": "What if an early tribe got super glue?",
    "desc": "He only wanted to fix his chair."
@@ -99,7 +49,27 @@
  ],
  "sent": {
   "e009": "h6KOlTpK1io",
-  "e010": "8-iGBJQQCDQ"
+  "e010": "8-iGBJQQCDQ",
+  "e005": "q04XuwUDobQ",
+  "e006": "I_SNye7fcBI",
+  "e007": "oDccfdYYTdU",
+  "e008": "S5Pj9Dgo-hs",
+  "e011": "L7vDbQ-QNHU",
+  "e012": "Wilh9-n_Eg4",
+  "e013": "g9nrDRKg8h8",
+  "e014": "nLT3qsij6as",
+  "e015": "gQjqCnLrusY",
+  "e016": "tKAcuzUzJa0"
  },
- "doing": null
+ "doing": {
+  "id": "e020",
+  "thing": "stone spears",
+  "comment": "Ugxy6-ztvhGUBsgK9514AaABAg"
+ },
+ "tries": {
+  "2026-12-26": 1
+ },
+ "fails": {
+  "Ugxy6-ztvhGUBsgK9514AaABAg": 1
+ }
 }
