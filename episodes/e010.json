@@ -1,0 +1,110 @@
+{
+ "id": "e010",
+ "staged": true,
+ "title": "What if an early tribe got a door?",
+ "desc": "Just the door. No walls. It works anyway.",
+ "music": "870812",
+ "object": {
+  "name": "a door"
+ },
+ "voices": {
+  "b0_0": "narrator",
+  "b1_0": "narrator",
+  "b1_1": "gronk",
+  "b2_0": "narrator",
+  "b3_0": "narrator",
+  "b4_0": "narrator",
+  "b5_0": "pip",
+  "b5_1": "mox",
+  "b6_0": "narrator",
+  "b7_0": "narrator",
+  "b8_0": "narrator"
+ },
+ "beats": [
+  {
+   "move": "shot",
+   "say": [
+    "An early tribe gets a door. Just the door."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "There are no walls. You can just walk around it.",
+    "Nobody walks around. It's a door!"
+   ],
+   "who": [
+    "n",
+    "g"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "So they line up, and they knock."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "That night, a tiger comes."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "It goes to the door."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Who is it?",
+    "It's the tiger."
+   ],
+   "who": [
+    "p",
+    "m"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "It brought flowers."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "It can see them. It waits anyway."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Would you open it?"
+   ],
+   "who": [
+    "n"
+   ]
+  }
+ ]
+}

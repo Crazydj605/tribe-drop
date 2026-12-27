@@ -1,0 +1,106 @@
+{
+ "id": "e017",
+ "staged": true,
+ "title": "What if an early tribe got super glue?",
+ "desc": "He only wanted to fix his chair.",
+ "music": "566952",
+ "object": {
+  "name": "super glue"
+ },
+ "voices": {
+  "b0_0": "narrator",
+  "b1_0": "narrator",
+  "b2_0": "gronk",
+  "b2_1": "narrator",
+  "b3_0": "narrator",
+  "b3_1": "mox",
+  "b4_0": "narrator",
+  "b5_0": "narrator",
+  "b5_1": "gronk",
+  "b6_0": "narrator",
+  "b6_1": "pip",
+  "b7_0": "narrator"
+ },
+ "beats": [
+  {
+   "move": "shot",
+   "say": [
+    "An early tribe gets super glue."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "The chief fixes his chair with it. Then he sits down."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "I can't get up!",
+    "So Pip pulls him. Now Pip is stuck."
+   ],
+   "who": [
+    "g",
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Luma pulls Pip. Now Luma is stuck.",
+    "I'm not touching that."
+   ],
+   "who": [
+    "n",
+    "m"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Then a tiger bites the chair. It can't let go."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "So it runs. And they all go with it.",
+    "Best chair ever!"
+   ],
+   "who": [
+    "n",
+    "g"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "They have been stuck for four days.",
+    "I have to go."
+   ],
+   "who": [
+    "n",
+    "p"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Who would you be stuck with?"
+   ],
+   "who": [
+    "n"
+   ]
+  }
+ ]
+}

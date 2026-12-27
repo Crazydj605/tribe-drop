@@ -2,11 +2,11 @@
 import json, os, re, sys, time, pathlib; root = pathlib.Path(__file__).resolve().parent.parent; sys.path[:0] = [str(root / 'lib'), str(root / 'film')]
 if (root / 'tools/hf').exists(): os.environ.setdefault('HF_HOME', str(root / 'tools/hf')); os.environ.setdefault('HF_HUB_OFFLINE', '1')
 import numpy as np, soundfile as sf
-REF = {'narrator': [('t4_y1', 'One year later, nobody is hungry.'), ('t4_y10', 'Ten years later, they have a city.'), ('t4_tig', 'And the tigers never left.')], 'mox': [('t3_hungry', 'Am I hungry?')], 'pip': [('t3_battery', "What's... a battery?")]}
+REF = {'narrator': [('t4_y1', 'One year later, nobody is hungry.'), ('t4_y10', 'Ten years later, they have a city.'), ('t4_tig', 'And the tigers never left.')], 'mox': [('t3_hungry', 'Am I hungry?')], 'pip': [('t3_battery', "What's... a battery?")], 'gronk': [('ref_gronk', 'I am the chief. This is my chair. Nobody touches my fish!')], 'luma': [('ref_luma', 'Oh, look at this! I love it. Can we keep it? Please?')], 'ai': [('t3_hello', 'Hello!'), ('t3_turn', 'Do not turn around.')]}
 NUM = dict(zip('one two three four five six seven eight nine ten'.split(), '1 2 3 4 5 6 7 8 9 10'.split())); norm = lambda s: [NUM.get(w, w) for w in re.sub(r"[^a-z0-9 ]", '', s.lower().replace('-', ' ')).split()]
 class W1:                                                                    # one heard word, small enough to keep
     def __init__(self, q): self.word, self.start, self.end = q.word, float(q.start), float(q.end)
-def lines(ep): return {f'b{i}_{j}': (b.get('voice', 'narrator'), t) for i, b in enumerate(ep['beats']) for j, t in enumerate(b.get('say', []))}
+def lines(ep): return {f'b{i}_{j}': (ep.get('voices', {}).get(f'b{i}_{j}') or b.get('voice', 'narrator'), t) for i, b in enumerate(ep['beats']) for j, t in enumerate(b.get('say', []))}
 def trim(a, sr):
     h = sr // 100; r = np.array([np.sqrt(np.mean(a[i:i + h] ** 2)) for i in range(0, len(a) - h, h)]); on = np.where(r > r.max() * .03)[0]; a = a[max(0, on[0] * h - sr // 40):on[-1] * h + sr // 9].copy(); w = sr // 80; a[:w] *= np.linspace(0, 1, w); a[-w * 3:] *= np.linspace(1, 0, w * 3); return a / np.abs(a).max() * .85
 def score(f, a, sr, say, who, W):

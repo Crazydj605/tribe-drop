@@ -1,0 +1,129 @@
+{
+ "id": "e005",
+ "staged": true,
+ "title": "What if an early tribe got baby oil?",
+ "desc": "Now nothing can catch them. There is one problem.",
+ "comment": {
+  "kind": "one",
+  "user": "@tenshi797",
+  "text": "Baby oil",
+  "likes": 0
+ },
+ "music": "677166",
+ "object": {
+  "name": "baby oil"
+ },
+ "voices": {
+  "b0_0": "narrator",
+  "b1_0": "narrator",
+  "b2_0": "narrator",
+  "b3_0": "narrator",
+  "b3_1": "gronk",
+  "b4_0": "narrator",
+  "b5_0": "narrator",
+  "b5_1": "mox",
+  "b6_0": "narrator",
+  "b7_0": "narrator",
+  "b7_1": "narrator",
+  "b8_0": "narrator",
+  "b9_0": "narrator"
+ },
+ "beats": [
+  {
+   "move": "shot",
+   "say": [
+    "Somebody commented, baby oil."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "So here you go."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "The tigers land in it. And they slide right out of town."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "So the chief has an idea. Oil on every street.",
+    "Now nothing can catch us!"
+   ],
+   "who": [
+    "n",
+    "g"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Then he takes one step."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Nobody can stand up anymore. Nobody can even sit down.",
+    "I've been trying since lunch."
+   ],
+   "who": [
+    "n",
+    "m"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Then the tigers come back."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Everybody runs. Nobody moves.",
+    "The tigers run too. They don't move either."
+   ],
+   "who": [
+    "n",
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "This has been going on for three days."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "What do we drop to save them?"
+   ],
+   "who": [
+    "n"
+   ]
+  }
+ ]
+}

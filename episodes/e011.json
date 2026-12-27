@@ -1,0 +1,109 @@
+{
+ "id": "e011",
+ "staged": true,
+ "title": "What if an early tribe got a traffic light?",
+ "desc": "Nobody told them what red means. They just know.",
+ "music": "518207",
+ "object": {
+  "name": "a traffic light"
+ },
+ "voices": {
+  "b0_0": "narrator",
+  "b1_0": "narrator",
+  "b2_0": "narrator",
+  "b2_1": "pip",
+  "b2_2": "gronk",
+  "b3_0": "narrator",
+  "b4_0": "narrator",
+  "b4_1": "narrator",
+  "b5_0": "narrator",
+  "b6_0": "narrator",
+  "b6_1": "mox",
+  "b7_0": "narrator",
+  "b7_1": "narrator"
+ },
+ "beats": [
+  {
+   "move": "shot",
+   "say": [
+    "An early tribe gets a traffic light."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "It turns red. Everybody stops."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Nobody told them to. They just know.",
+    "My nose itches.",
+    "Don't."
+   ],
+   "who": [
+    "n",
+    "p",
+    "g"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Then a tiger attacks. It sees the light."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "It turns green. Everybody runs.",
+    "It turns red. Everybody stops."
+   ],
+   "who": [
+    "n",
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "This goes on all night."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "In the morning, it stays red. And Mox just walks.",
+    "It's a lamp."
+   ],
+   "who": [
+    "n",
+    "m"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "They are still standing there.",
+    "Would you have waited?"
+   ],
+   "who": [
+    "n",
+    "n"
+   ]
+  }
+ ]
+}

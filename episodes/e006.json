@@ -1,0 +1,138 @@
+{
+ "id": "e006",
+ "staged": true,
+ "title": "What if an early tribe got a pet rock?",
+ "desc": "His name is Kevin. He has never lost a staring contest.",
+ "comment": {
+  "kind": "one",
+  "user": "@WyattDinet",
+  "text": "A pet rock",
+  "likes": 0
+ },
+ "music": "410520",
+ "object": {
+  "name": "a pet rock"
+ },
+ "voices": {
+  "b0_0": "narrator",
+  "b1_0": "narrator",
+  "b2_0": "luma",
+  "b2_1": "narrator",
+  "b3_0": "narrator",
+  "b3_1": "gronk",
+  "b4_0": "narrator",
+  "b5_0": "narrator",
+  "b5_1": "narrator",
+  "b6_0": "narrator",
+  "b6_1": "gronk",
+  "b6_2": "mox",
+  "b7_0": "narrator",
+  "b8_0": "narrator",
+  "b9_0": "pip",
+  "b9_1": "narrator"
+ },
+ "beats": [
+  {
+   "move": "shot",
+   "say": [
+    "Somebody commented, a pet rock."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "It has eyes. So it's alive."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "His name is Kevin!",
+    "Kevin gets the best bed."
+   ],
+   "who": [
+    "l",
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Kevin gets the first fish.",
+    "He's not even eating it."
+   ],
+   "who": [
+    "n",
+    "g"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Then the tiger comes. Everybody runs. Kevin doesn't."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "He doesn't even blink.",
+    "So the tiger leaves."
+   ],
+   "who": [
+    "n",
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "So now Kevin is the chief.",
+    "He hasn't said one word.",
+    "Best chief we ever had."
+   ],
+   "who": [
+    "n",
+    "g",
+    "m"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Then Pip gives him a bath. And his eyes come off."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "He puts him down for one second. Next to some other rocks."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Kevin?",
+    "So, which one is Kevin?"
+   ],
+   "who": [
+    "p",
+    "n"
+   ]
+  }
+ ]
+}

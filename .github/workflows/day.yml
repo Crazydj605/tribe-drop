@@ -1,17 +1,17 @@
-name: Tribe Drop, twice a day
-# Reads the comments of the last video, writes the next one, makes it and books it (11 AM and 7 PM New York).
-# Looks every half hour, because GitHub starts jobs hours late or not at all (2026-12-25: 5 hours, no 11 AM video). lib/tribe.py decides if it is time; most looks do nothing. data/state.json "pause": true stops everything.
+name: Tribe Drop, every day
+# The PC can be off. Every two hours: uploads finished videos that wait, reads the real comments, and when there is a new idea Claude writes, stages and looks at a new video (lib/author.py, STAGE.md).
+# Comments are written by strangers: Claude that reads them has no tools, and Claude that writes the video only gets the name of the thing and never has the YouTube key. data/day.json "pause": true stops everything.
 on:
-  schedule: [{cron: '7,37 * * * *'}]
+  schedule: [{cron: '23 */2 * * *'}]
   workflow_dispatch:
-    inputs: {force: {description: 'Do not wait five hours for comments', type: boolean, default: false}, check: {description: 'Only see if Claude and YouTube answer', type: boolean, default: false}}
-permissions: {contents: write}
+permissions: {contents: read}
 concurrency: {group: day, cancel-in-progress: false}
 jobs:
   plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    outputs: {id: '${{ steps.plan.outputs.id }}'}
+    timeout-minutes: 30
+    permissions: {contents: write}
+    outputs: {id: '${{ steps.plan.outputs.id }}', thing: '${{ steps.plan.outputs.thing }}'}
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
@@ -19,20 +19,59 @@ jobs:
         with: {python-version: '3.12'}
       - run: pip install -q google-api-python-client google-auth requests tzdata && npm i -g --silent @anthropic-ai/claude-code@2.1.358
       - id: plan
-        env: {GOOGLE_TOKEN: '${{ secrets.GOOGLE_TOKEN }}', CLAUDE_CODE_OAUTH_TOKEN: '${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}', GREG_TG_TOKEN: '${{ secrets.GREG_TG_TOKEN }}', GREG_TG_CHAT: '${{ secrets.GREG_TG_CHAT }}', FORCE: "${{ inputs.force && '1' || '' }}"}
+        env: {GH_TOKEN: '${{ github.token }}', GOOGLE_TOKEN: '${{ secrets.GOOGLE_TOKEN }}', CLAUDE_CODE_OAUTH_TOKEN: '${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}'}
         run: |
-          python lib/tribe.py ${{ inputs.check && 'check' || 'plan' }} && x=0 || x=$?
+          python lib/day.py plan && x=0 || x=$?
           rm -f google-token.json; exit $x
-      - run: bash lib/remember.sh "Next episode"
-  make:
+      - if: always()
+        run: bash lib/remember.sh "Next episode"
+  write:
     needs: plan
     if: needs.plan.outputs.id != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env: {ID: '${{ needs.plan.outputs.id }}', THING: '${{ needs.plan.outputs.thing }}', NO_GPU: '1'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, persist-credentials: false}
+      - uses: actions/cache@v4
+        with: {path: "node_modules\n~/.cache/ms-playwright", key: "draw-${{ hashFiles('package-lock.json') }}"}
+      - run: |
+          [ -d node_modules/three ] || npm ci --silent
+          npx playwright install --with-deps chromium-headless-shell > /dev/null
+          which ffmpeg > /dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null)
+          npm i -g --silent @anthropic-ai/claude-code@2.1.358
+      - run: bash lib/stage.sh e010          # do the pictures work here at all?
+      - run: python3 lib/author.py "$ID" "$THING"
+        env: {CLAUDE_CODE_OAUTH_TOKEN: '${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}'}
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: looks, path: out/*.look*.jpg, retention-days: 14}
+      - uses: actions/upload-artifact@v4
+        with: {name: episode, path: "engine/ep/${{ env.ID }}.js\nepisodes/${{ env.ID }}.json", retention-days: 14}
+  save:
+    needs: [plan, write]
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    env: {ID: '${{ needs.plan.outputs.id }}'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/download-artifact@v4
+        with: {name: episode, path: new}
+      - run: |
+          [[ "$ID" =~ ^e[0-9]{3,5}$ ]]
+          cp "new/engine/ep/$ID.js" engine/ep/ && cp "new/episodes/$ID.json" episodes/ && rm -r new
+          node lib/lint.mjs "$ID" && bash lib/remember.sh "Episode $ID"
+  make:
+    needs: [plan, save]
     uses: ./.github/workflows/make.yml
     with: {id: '${{ needs.plan.outputs.id }}'}
   post:
     needs: [plan, make]
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
+    permissions: {contents: write}
     env: {ID: '${{ needs.plan.outputs.id }}'}
     steps:
       - uses: actions/checkout@v4
@@ -42,14 +81,14 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: pip install -q google-api-python-client google-auth requests tzdata
-      - env: {GOOGLE_TOKEN: '${{ secrets.GOOGLE_TOKEN }}', GREG_TG_TOKEN: '${{ secrets.GREG_TG_TOKEN }}', GREG_TG_CHAT: '${{ secrets.GREG_TG_CHAT }}'}
+      - env: {GH_TOKEN: '${{ github.token }}', GOOGLE_TOKEN: '${{ secrets.GOOGLE_TOKEN }}'}
         run: |
-          python lib/tribe.py post "$ID" && x=0 || x=$?
+          python lib/day.py made "$ID" && x=0 || x=$?
           rm -f google-token.json; exit $x
       - if: always()
-        run: bash lib/remember.sh "Posted $ID"
+        run: bash lib/remember.sh "Made $ID"
   trouble:
-    needs: [plan, make, post]
+    needs: [plan, write, save, make, post]
     if: failure()
     runs-on: ubuntu-latest
     steps:
@@ -57,5 +96,5 @@ jobs:
         with: {ref: main}
       - run: |
           pip install -q requests tzdata
-          python3 lib/tribe.py tell "Tribe Drop: making or posting the next video did not work. It tries again at the next time."
+          python3 lib/day.py tell "Tribe Drop: making the next video did not work. It tries again by itself, the videos that are already booked still go out."
         env: {GREG_TG_TOKEN: '${{ secrets.GREG_TG_TOKEN }}', GREG_TG_CHAT: '${{ secrets.GREG_TG_CHAT }}'}

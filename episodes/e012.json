@@ -1,0 +1,113 @@
+{
+ "id": "e012",
+ "staged": true,
+ "title": "What if an early tribe got sunglasses?",
+ "desc": "He turned off the sun. At least, he thinks he did.",
+ "music": "721148",
+ "object": {
+  "name": "sunglasses"
+ },
+ "voices": {
+  "b0_0": "narrator",
+  "b1_0": "gronk",
+  "b2_0": "narrator",
+  "b3_0": "narrator",
+  "b3_1": "gronk",
+  "b4_0": "pip",
+  "b4_1": "gronk",
+  "b5_0": "narrator",
+  "b6_0": "narrator",
+  "b6_1": "gronk",
+  "b7_0": "narrator",
+  "b8_0": "narrator"
+ },
+ "beats": [
+  {
+   "move": "shot",
+   "say": [
+    "An early chief gets sunglasses."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "I turned off the sun."
+   ],
+   "who": [
+    "g"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "He takes them off. The sun is back."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "So now he decides when it is night.",
+    "Night!"
+   ],
+   "who": [
+    "n",
+    "g"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "It's lunch.",
+    "It's night."
+   ],
+   "who": [
+    "p",
+    "g"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Then it really gets dark. He takes them off."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "On. Off. On. Off. Nothing.",
+    "I broke the sun."
+   ],
+   "who": [
+    "n",
+    "g"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "He cries all night. Everybody else knows it comes back."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Do you tell him?"
+   ],
+   "who": [
+    "n"
+   ]
+  }
+ ]
+}

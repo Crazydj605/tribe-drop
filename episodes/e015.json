@@ -1,0 +1,113 @@
+{
+ "id": "e015",
+ "staged": true,
+ "title": "What if an early tribe got a mirror?",
+ "desc": "There is another chief in there. He looks angry.",
+ "music": "508714",
+ "object": {
+  "name": "a mirror"
+ },
+ "voices": {
+  "b0_0": "narrator",
+  "b1_0": "narrator",
+  "b1_1": "gronk",
+  "b2_0": "narrator",
+  "b3_0": "narrator",
+  "b4_0": "narrator",
+  "b4_1": "gronk",
+  "b5_0": "narrator",
+  "b6_0": "narrator",
+  "b7_0": "pip",
+  "b7_1": "mox",
+  "b8_0": "narrator"
+ },
+ "beats": [
+  {
+   "move": "shot",
+   "say": [
+    "An early tribe gets a mirror."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "The chief looks inside. Somebody is in there.",
+    "Who is that?"
+   ],
+   "who": [
+    "n",
+    "g"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "He makes a mean face. The other guy does too."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "So he punches him."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Now there are nine of him.",
+    "They have an army!"
+   ],
+   "who": [
+    "n",
+    "g"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "He is outnumbered. So he gives up."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "All nine of them give up too."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "So... did we win?",
+    "He lost to himself."
+   ],
+   "who": [
+    "p",
+    "m"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Who should be the chief now?"
+   ],
+   "who": [
+    "n"
+   ]
+  }
+ ]
+}

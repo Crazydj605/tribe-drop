@@ -1,0 +1,110 @@
+{
+ "id": "e019",
+ "staged": true,
+ "title": "What if an early tribe got hot sauce?",
+ "desc": "He thought it was juice.",
+ "music": "685206",
+ "object": {
+  "name": "hot sauce"
+ },
+ "voices": {
+  "b0_0": "narrator",
+  "b1_0": "narrator",
+  "b2_0": "narrator",
+  "b3_0": "narrator",
+  "b4_0": "narrator",
+  "b5_0": "mox",
+  "b5_1": "narrator",
+  "b6_0": "narrator",
+  "b6_1": "gronk",
+  "b7_0": "narrator",
+  "b8_0": "narrator"
+ },
+ "beats": [
+  {
+   "move": "shot",
+   "say": [
+    "An early tribe gets hot sauce."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "The chief thinks it is juice. He drinks all of it."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "For a second, nothing happens."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "He runs to the lake."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Now there is no lake."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Hold still.",
+    "Dinner is ready in two seconds."
+   ],
+   "who": [
+    "m",
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Then a tiger jumps out.",
+    "Hi."
+   ],
+   "who": [
+    "n",
+    "g"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "The chief is happy again. Then he has to sneeze."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Where do you point him?"
+   ],
+   "who": [
+    "n"
+   ]
+  }
+ ]
+}

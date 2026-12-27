@@ -1,0 +1,113 @@
+{
+ "id": "e016",
+ "staged": true,
+ "title": "What if an early tribe got an alarm clock?",
+ "desc": "He killed it. It came back nine minutes later.",
+ "music": "464923",
+ "object": {
+  "name": "an alarm clock"
+ },
+ "voices": {
+  "b0_0": "narrator",
+  "b1_0": "narrator",
+  "b2_0": "narrator",
+  "b2_1": "gronk",
+  "b3_0": "narrator",
+  "b4_0": "narrator",
+  "b5_0": "narrator",
+  "b5_1": "mox",
+  "b6_0": "narrator",
+  "b7_0": "narrator",
+  "b8_0": "narrator",
+  "b8_1": "narrator"
+ },
+ "beats": [
+  {
+   "move": "shot",
+   "say": [
+    "An early tribe gets an alarm clock."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "It screams at them."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "The chief hits it. It stops.",
+    "I killed it."
+   ],
+   "who": [
+    "n",
+    "g"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Nine minutes later."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "He kills it again. It comes back again."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Nobody sleeps for a week.",
+    "I miss the tigers."
+   ],
+   "who": [
+    "n",
+    "m"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "So they give it to a tiger."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Finally, it is quiet."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Nine minutes later.",
+    "Snooze, or run?"
+   ],
+   "who": [
+    "n",
+    "n"
+   ]
+  }
+ ]
+}

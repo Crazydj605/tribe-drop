@@ -1,0 +1,110 @@
+{
+ "id": "e018",
+ "staged": true,
+ "title": "What if an early tribe got bubble wrap?",
+ "desc": "There is one bubble left. Nobody is blinking.",
+ "music": "733259",
+ "object": {
+  "name": "bubble wrap"
+ },
+ "voices": {
+  "b0_0": "narrator",
+  "b1_0": "narrator",
+  "b2_0": "narrator",
+  "b3_0": "narrator",
+  "b4_0": "narrator",
+  "b5_0": "narrator",
+  "b6_0": "gronk",
+  "b6_1": "luma",
+  "b6_2": "pip",
+  "b7_0": "narrator",
+  "b8_0": "narrator"
+ },
+ "beats": [
+  {
+   "move": "shot",
+   "say": [
+    "An early tribe gets bubble wrap."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Pip pokes one."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Now nobody hunts. Nobody cooks. Nobody sleeps."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "A tiger comes to eat them. Then it steps on one."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "So now it lives here."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Then there is one left."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "I am the chief.",
+    "I found it!",
+    "I only had six."
+   ],
+   "who": [
+    "g",
+    "l",
+    "p"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Nobody has blinked in an hour."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "What would you trade for the last one?"
+   ],
+   "who": [
+    "n"
+   ]
+  }
+ ]
+}

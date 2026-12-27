@@ -1,0 +1,126 @@
+{
+ "id": "e013",
+ "staged": true,
+ "title": "What if an early tribe got a vending machine?",
+ "desc": "Pip got in. Getting out costs two dollars.",
+ "music": "514988",
+ "object": {
+  "name": "a vending machine"
+ },
+ "voices": {
+  "b0_0": "narrator",
+  "b1_0": "narrator",
+  "b1_1": "gronk",
+  "b2_0": "narrator",
+  "b2_1": "pip",
+  "b3_0": "narrator",
+  "b4_0": "narrator",
+  "b4_1": "pip",
+  "b5_0": "narrator",
+  "b6_0": "narrator",
+  "b7_0": "narrator",
+  "b8_0": "mox",
+  "b8_1": "pip",
+  "b9_0": "narrator"
+ },
+ "beats": [
+  {
+   "move": "shot",
+   "say": [
+    "An early tribe gets a vending machine."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "It wants money. They don't have money.",
+    "I am the chief!"
+   ],
+   "who": [
+    "n",
+    "g"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "So Pip climbs in.",
+    "I'm in!"
+   ],
+   "who": [
+    "n",
+    "p"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "He eats the whole machine."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Now he doesn't fit through the door.",
+    "I'm stuck."
+   ],
+   "who": [
+    "n",
+    "p"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "So now he is B7."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Then Luma finds a coin. It is the only coin in the world."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "B7 is Pip. B6 is a fish."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "I do like fish.",
+    "Mox?"
+   ],
+   "who": [
+    "m",
+    "p"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "One coin. What do you press?"
+   ],
+   "who": [
+    "n"
+   ]
+  }
+ ]
+}

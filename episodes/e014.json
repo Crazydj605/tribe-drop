@@ -1,0 +1,110 @@
+{
+ "id": "e014",
+ "staged": true,
+ "title": "What if an early tribe got a whoopee cushion?",
+ "desc": "It was the pillow. It was definitely the pillow.",
+ "music": "677166",
+ "object": {
+  "name": "a whoopee cushion"
+ },
+ "voices": {
+  "b0_0": "narrator",
+  "b1_0": "narrator",
+  "b2_0": "gronk",
+  "b2_1": "mox",
+  "b3_0": "narrator",
+  "b4_0": "narrator",
+  "b5_0": "narrator",
+  "b6_0": "narrator",
+  "b7_0": "gronk",
+  "b7_1": "mox",
+  "b8_0": "narrator"
+ },
+ "beats": [
+  {
+   "move": "shot",
+   "say": [
+    "An early tribe gets a soft new pillow."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "The chief gets it, for his big speech."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "That was the pillow.",
+    "Sure."
+   ],
+   "who": [
+    "g",
+    "m"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "He sits down again, to prove it."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "So everybody has to try it."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "So it was the pillow. And everybody laughs."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Then the chief sits down on a rock."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "That was the pillow.",
+    "I have the pillow."
+   ],
+   "who": [
+    "g",
+    "m"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Who do you blame?"
+   ],
+   "who": [
+    "n"
+   ]
+  }
+ ]
+}

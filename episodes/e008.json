@@ -1,0 +1,123 @@
+{
+ "id": "e008",
+ "staged": true,
+ "title": "What if an early tribe got balloons?",
+ "desc": "Going up is easy. Nobody asked about the other part.",
+ "music": "666720",
+ "object": {
+  "name": "helium balloons"
+ },
+ "voices": {
+  "b0_0": "narrator",
+  "b1_0": "narrator",
+  "b2_0": "narrator",
+  "b3_0": "narrator",
+  "b3_1": "pip",
+  "b4_0": "narrator",
+  "b5_0": "narrator",
+  "b6_0": "gronk",
+  "b6_1": "mox",
+  "b7_0": "narrator",
+  "b8_0": "narrator",
+  "b9_0": "narrator",
+  "b9_1": "narrator"
+ },
+ "beats": [
+  {
+   "move": "shot",
+   "say": [
+    "This tribe is stuck in a giant hole."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "So they get balloons."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "One balloon does nothing."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Ten balloons lift Pip.",
+    "Put me down!"
+   ],
+   "who": [
+    "n",
+    "p"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "A hundred balloons lift everybody."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "They fly out of the hole. Then they keep flying."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "How do we get down?",
+    "You ask that now?"
+   ],
+   "who": [
+    "g",
+    "m"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Pip has a spear. He pops one. It's not his."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "The chief lands on a tiger."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "The others are still up there. With one spear.",
+    "Would you pop yours?"
+   ],
+   "who": [
+    "n",
+    "n"
+   ]
+  }
+ ]
+}

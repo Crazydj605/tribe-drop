@@ -1,0 +1,113 @@
+{
+ "id": "e007",
+ "staged": true,
+ "title": "What if an early tribe got a robot vacuum?",
+ "desc": "It only has one job. It is a little too good at it.",
+ "music": "723173",
+ "object": {
+  "name": "a robot vacuum"
+ },
+ "voices": {
+  "b0_0": "narrator",
+  "b1_0": "narrator",
+  "b2_0": "luma",
+  "b2_1": "mox",
+  "b3_0": "narrator",
+  "b4_0": "narrator",
+  "b5_0": "gronk",
+  "b5_1": "narrator",
+  "b6_0": "narrator",
+  "b7_0": "narrator",
+  "b7_1": "mox",
+  "b8_0": "narrator"
+ },
+ "beats": [
+  {
+   "move": "shot",
+   "say": [
+    "An early tribe gets a robot vacuum."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "It only knows one thing. It eats dirt."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Look! I can see the floor!",
+    "The floor is dirt."
+   ],
+   "who": [
+    "l",
+    "m"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "By lunch, there is a small hole."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "By dinner, they live in it."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Turn it off!",
+    "Pip finds a button. It says, deep clean."
+   ],
+   "who": [
+    "g",
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Now they are a mile down."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "It did a really good job.",
+    "It's very clean down here."
+   ],
+   "who": [
+    "n",
+    "m"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "How would you get them out?"
+   ],
+   "who": [
+    "n"
+   ]
+  }
+ ]
+}

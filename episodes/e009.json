@@ -1,0 +1,100 @@
+{
+ "id": "e009",
+ "staged": true,
+ "title": "What if an early tribe got a boomerang?",
+ "desc": "He throws it away. It has other plans.",
+ "music": "759114",
+ "object": {
+  "name": "a boomerang"
+ },
+ "voices": {
+  "b0_0": "narrator",
+  "b1_0": "narrator",
+  "b2_0": "narrator",
+  "b3_0": "narrator",
+  "b4_0": "luma",
+  "b4_1": "narrator",
+  "b5_0": "narrator",
+  "b6_0": "narrator",
+  "b7_0": "pip",
+  "b7_1": "narrator"
+ },
+ "beats": [
+  {
+   "move": "shot",
+   "say": [
+    "An early tribe gets a boomerang."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "The chief throws it away. It comes back."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "He throws it harder. It comes back harder."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "So he throws it at a tiger. It comes back. With the tiger."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Throw something else!",
+    "So he throws Pip."
+   ],
+   "who": [
+    "l",
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Pip does not come back."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "The next morning, he does."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "I went all the way around.",
+    "What would you throw?"
+   ],
+   "who": [
+    "p",
+    "n"
+   ]
+  }
+ ]
+}
