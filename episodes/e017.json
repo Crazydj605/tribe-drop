@@ -19,7 +19,8 @@
   "b5_1": "gronk",
   "b6_0": "narrator",
   "b6_1": "pip",
-  "b7_0": "narrator"
+  "b7_0": "narrator",
+  "b7_1": "narrator"
  },
  "beats": [
   {
@@ -96,9 +97,11 @@
   {
    "move": "shot",
    "say": [
-    "Who would you be stuck with?"
+    "Who would you be stuck with?",
+    "Comment your answer!"
    ],
    "who": [
+    "n",
     "n"
    ]
   }

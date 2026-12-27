@@ -29,7 +29,8 @@
   "b7_0": "narrator",
   "b8_0": "narrator",
   "b9_0": "pip",
-  "b9_1": "narrator"
+  "b9_1": "narrator",
+  "b9_2": "narrator"
  },
  "beats": [
   {
@@ -127,10 +128,12 @@
    "move": "shot",
    "say": [
     "Kevin?",
-    "So, which one is Kevin?"
+    "So, which one is Kevin?",
+    "Comment your answer!"
    ],
    "who": [
     "p",
+    "n",
     "n"
    ]
   }

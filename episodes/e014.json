@@ -18,7 +18,8 @@
   "b6_0": "narrator",
   "b7_0": "gronk",
   "b7_1": "mox",
-  "b8_0": "narrator"
+  "b8_0": "narrator",
+  "b8_1": "narrator"
  },
  "beats": [
   {
@@ -100,9 +101,11 @@
   {
    "move": "shot",
    "say": [
-    "Who do you blame?"
+    "Who do you blame?",
+    "Comment your answer!"
    ],
    "who": [
+    "n",
     "n"
    ]
   }

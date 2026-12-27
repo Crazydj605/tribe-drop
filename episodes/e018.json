@@ -18,7 +18,8 @@
   "b6_1": "luma",
   "b6_2": "pip",
   "b7_0": "narrator",
-  "b8_0": "narrator"
+  "b8_0": "narrator",
+  "b8_1": "narrator"
  },
  "beats": [
   {
@@ -100,9 +101,11 @@
   {
    "move": "shot",
    "say": [
-    "What would you trade for the last one?"
+    "What would you trade for the last one?",
+    "Comment your answer!"
    ],
    "who": [
+    "n",
     "n"
    ]
   }

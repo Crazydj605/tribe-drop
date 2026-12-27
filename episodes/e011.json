@@ -20,7 +20,8 @@
   "b6_0": "narrator",
   "b6_1": "mox",
   "b7_0": "narrator",
-  "b7_1": "narrator"
+  "b7_1": "narrator",
+  "b7_2": "narrator"
  },
  "beats": [
   {
@@ -98,9 +99,11 @@
    "move": "shot",
    "say": [
     "They are still standing there.",
-    "Would you have waited?"
+    "Would you have waited?",
+    "Comment your answer!"
    ],
    "who": [
+    "n",
     "n",
     "n"
    ]

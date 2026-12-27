@@ -2,7 +2,7 @@
 python lib/day.py plan        uploads what waits, then decides if a new video is made (prints id= and thing=)
 python lib/day.py made e020   puts a finished video at the front of the queue and uploads it
 A video from a real comment takes the next posting time, everything booked after it moves one place back. YouTube posts by itself at 11 AM and 7 PM New York."""
-import datetime as dt, json, os, pathlib, re, subprocess, sys
+import datetime as dt, json, os, pathlib, re, subprocess, sys, time
 from zoneinfo import ZoneInfo
 root = pathlib.Path(__file__).resolve().parent.parent; sys.path[:0] = [str(root), str(root / 'lib')]; import write as w; from tribe import tell
 SF = root / 'data/day.json'; NY = ZoneInfo('America/New_York'); now = lambda: dt.datetime.now(NY); load = lambda: json.loads(SF.read_text(encoding='utf8')); save = lambda s: SF.write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding='utf8')
@@ -21,12 +21,20 @@ def booked(yt):
     from youtube import CHANNEL; I = [x['contentDetails']['videoId'] for x in yt.playlistItems().list(part='contentDetails', playlistId='UU' + CHANNEL[2:], maxResults=50).execute()['items']]
     return {dt.datetime.fromisoformat(v['status']['publishAt'].replace('Z', '+00:00')).astimezone(NY): v['id'] for v in yt.videos().list(part='status', id=','.join(I)).execute()['items'] if v['status'].get('publishAt') and v['status']['privacyStatus'] == 'private'}
 def move(yt, vid, t): yt.videos().update(part='status', body={'id': vid, 'status': {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False, 'publishAt': Z(t)}}).execute()
+def hold(yt, vid):      # private without a time: it can never go out (looks if it worked)
+    for _ in range(4):
+        yt.videos().update(part='status', body={'id': vid, 'status': {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False}}).execute()
+        if not yt.videos().list(part='status', id=vid).execute()['items'][0]['status'].get('publishAt'): return
+        time.sleep(5)
+    raise SystemExit('could not take the time off ' + vid)
 def fill(yt, s):
     """uploads the queue until YouTube says enough for today"""
-    from googleapiclient.http import MediaFileUpload; from googleapiclient.errors import HttpError; B = booked(yt); taken = {t: v for t, v in B.items() if t > now()}
+    from googleapiclient.http import MediaFileUpload; from googleapiclient.errors import HttpError; B = booked(yt); taken = {t: v for t, v in B.items() if t > now() + dt.timedelta(minutes=5)}
     while s['queue']:
         q = s['queue'][0]; id = q['id']; f = root / f'out/{id}.mp4'; f.parent.mkdir(exist_ok=True)
-        if id in s['sent']: s['queue'].pop(0); save(s); continue
+        old = q.get('replace')                                                # a better version of a video that is booked already: same time, the old one is held
+        if old and old not in taken.values(): print(id, 'is already out, the old version stays'); s['queue'].pop(0); save(s); continue
+        if id in s['sent'] and not old: s['queue'].pop(0); save(s); continue
         if not f.exists(): subprocess.run(['gh', 'release', 'download', 'videos', '-p', f'{id}.mp4', '-D', str(f.parent)], check=True)
         at = next(t for t in slots() if q.get('front') or t not in taken); body = {'snippet': {'title': q['title'], 'description': q['desc'] + '\n\nWhat should fall on them next? Tell us in the comments.\n\n#shorts #animation #cartoon', 'categoryId': '23'}, 'status': {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False}}
         try: r = yt.videos().insert(part='snippet,status', body=body, media_body=MediaFileUpload(str(f), mimetype='video/mp4', resumable=True)).execute()
@@ -34,6 +42,7 @@ def fill(yt, s):
             if any(x in str(e) for x in ('uploadLimitExceeded', 'quotaExceeded', 'rateLimitExceeded')): print('YouTube says enough for now, the rest goes later'); break
             raise
         s['sent'][id] = r['id']; s['queue'].pop(0); save(s)                    # remembered first: never uploaded twice
+        if old: at = next(t for t, v in taken.items() if v == old); hold(yt, old); move(yt, r['id'], at); taken[at] = r['id']; print('replaced', f'{at:%a %b %d %I %p}', id, 'https://youtube.com/shorts/' + r['id'], flush=True); continue
         chain = []; new = {at: r['id']}
         if at in taken:                                                       # everything from here moves one place back, up to the first free time
             for t in slots():

@@ -21,7 +21,8 @@
   "b7_0": "narrator",
   "b8_0": "mox",
   "b8_1": "pip",
-  "b9_0": "narrator"
+  "b9_0": "narrator",
+  "b9_1": "narrator"
  },
  "beats": [
   {
@@ -116,9 +117,11 @@
   {
    "move": "shot",
    "say": [
-    "One coin. What do you press?"
+    "One coin. What do you press?",
+    "Comment your answer!"
    ],
    "who": [
+    "n",
     "n"
    ]
   }

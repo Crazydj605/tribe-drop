@@ -18,7 +18,8 @@
   "b6_0": "narrator",
   "b6_1": "gronk",
   "b7_0": "narrator",
-  "b8_0": "narrator"
+  "b8_0": "narrator",
+  "b8_1": "narrator"
  },
  "beats": [
   {
@@ -100,9 +101,11 @@
   {
    "move": "shot",
    "say": [
-    "Where do you point him?"
+    "Where do you point him?",
+    "Comment your answer!"
    ],
    "who": [
+    "n",
     "n"
    ]
   }

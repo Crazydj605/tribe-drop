@@ -11,7 +11,7 @@ gronk (g): big proud chief. pip (p): scared boy, always gets sent. luma (l): cur
 - 60 to 95 words. Short sentences, present tense, plain words, 3 to 9 words each. Every line is recorded alone, so it must sound finished alone. No digits, dashes, brands, real people or swearing.
 - Dry and specific is funny. Never explain the joke, no puns, no lesson, nothing that sounds like an advert or like an AI. At most 5 lines by people, each very short. A listener who sees no picture must still get it.
 - The object drops in the first 2 seconds. Something changes in every shot. A twist nobody expects in the last third.
-- The last line is an engaging question about what the VIEWER would do, pick, drop or trade, at the moment of most tension. It must be answerable in a few words and people should disagree about it. "Who wins?" and "Who gives up first?" are too weak.
+- The very last line is always `['n', 'Comment your answer!']`, right after the question, in the same shot (tail about 1). The line before it is an engaging question about what the VIEWER would do, pick, drop or trade, at the moment of most tension. It must be answerable in a few words and people should disagree about it. "Who wins?" and "Who gives up first?" are too weak.
 - If the comment asks for something that solves a problem, let them try exactly that, and let it go wrong in its own way.
 
 ## Look first

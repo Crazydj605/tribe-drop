@@ -17,7 +17,8 @@
   "b5_0": "narrator",
   "b6_0": "narrator",
   "b7_0": "pip",
-  "b7_1": "narrator"
+  "b7_1": "narrator",
+  "b7_2": "narrator"
  },
  "beats": [
   {
@@ -89,10 +90,12 @@
    "move": "shot",
    "say": [
     "I went all the way around.",
-    "What would you throw?"
+    "What would you throw?",
+    "Comment your answer!"
    ],
    "who": [
     "p",
+    "n",
     "n"
    ]
   }
