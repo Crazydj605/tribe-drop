@@ -1,0 +1,149 @@
+{
+ "id": "e020",
+ "staged": true,
+ "title": "What if an early tribe got stone spears?",
+ "desc": "Lunch turned out to be very good at catching.",
+ "comment": {
+  "kind": "one",
+  "user": "@Togore_MrE",
+  "text": "...give them Stone spears...",
+  "likes": 0
+ },
+ "music": "410520",
+ "object": {
+  "name": "stone spears"
+ },
+ "voices": {
+  "b0_0": "narrator",
+  "b1_0": "mox",
+  "b2_0": "narrator",
+  "b3_0": "narrator",
+  "b4_0": "narrator",
+  "b5_0": "mox",
+  "b6_0": "narrator",
+  "b7_0": "narrator",
+  "b7_1": "pip",
+  "b8_0": "narrator",
+  "b9_0": "narrator",
+  "b9_1": "pip",
+  "b10_0": "narrator",
+  "b11_0": "narrator",
+  "b11_1": "narrator"
+ },
+ "beats": [
+  {
+   "move": "shot",
+   "say": [
+    "Somebody commented, stone spears."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Rude."
+   ],
+   "who": [
+    "m"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "The tribe is hungry. A mammoth is a lot of lunch."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "The chief throws his spear. The mammoth catches it."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "So Luma throws hers. It catches that too."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "Stop giving it spears."
+   ],
+   "who": [
+    "m"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "By sunset, it has all the spears."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "After dark, it walks into camp.",
+    "It's armed!"
+   ],
+   "who": [
+    "n",
+    "p"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "It puts every spear down."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "It pushes one to Pip. Then it wags its tail.",
+    "Good boy?"
+   ],
+   "who": [
+    "n",
+    "p"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "The hunt lasts nine days."
+   ],
+   "who": [
+    "n"
+   ]
+  },
+  {
+   "move": "shot",
+   "say": [
+    "The chief is still hungry. And it's his turn.",
+    "Friend, or lunch?"
+   ],
+   "who": [
+    "n",
+    "n"
+   ]
+  }
+ ]
+}
