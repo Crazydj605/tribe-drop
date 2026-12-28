@@ -1,6 +1,6 @@
 {
  "pause": false,
- "n": 22,
+ "n": 23,
  "used": [
   "AI",
   "a book",
@@ -37,78 +37,6 @@
  ],
  "queue": [
   {
-   "id": "e020",
-   "title": "What if an early tribe got stone spears?",
-   "desc": "Lunch turned out to be very good at catching.",
-   "front": true
-  },
-  {
-   "id": "e009",
-   "title": "What if an early tribe got a boomerang?",
-   "desc": "He throws it away. It has other plans.",
-   "replace": "h6KOlTpK1io"
-  },
-  {
-   "id": "e005",
-   "title": "What if an early tribe got baby oil?",
-   "desc": "Now nothing can catch them. There is one problem.",
-   "replace": "q04XuwUDobQ"
-  },
-  {
-   "id": "e006",
-   "title": "What if an early tribe got a pet rock?",
-   "desc": "His name is Kevin. He has never lost a staring contest.",
-   "replace": "I_SNye7fcBI"
-  },
-  {
-   "id": "e007",
-   "title": "What if an early tribe got a robot vacuum?",
-   "desc": "It only has one job. It is a little too good at it.",
-   "replace": "oDccfdYYTdU"
-  },
-  {
-   "id": "e008",
-   "title": "What if an early tribe got balloons?",
-   "desc": "Going up is easy. Nobody asked about the other part.",
-   "replace": "S5Pj9Dgo-hs"
-  },
-  {
-   "id": "e011",
-   "title": "What if an early tribe got a traffic light?",
-   "desc": "Nobody told them what red means. They just know.",
-   "replace": "L7vDbQ-QNHU"
-  },
-  {
-   "id": "e012",
-   "title": "What if an early tribe got sunglasses?",
-   "desc": "He turned off the sun. At least, he thinks he did.",
-   "replace": "Wilh9-n_Eg4"
-  },
-  {
-   "id": "e013",
-   "title": "What if an early tribe got a vending machine?",
-   "desc": "Pip got in. Getting out costs two dollars.",
-   "replace": "g9nrDRKg8h8"
-  },
-  {
-   "id": "e014",
-   "title": "What if an early tribe got a whoopee cushion?",
-   "desc": "It was the pillow. It was definitely the pillow.",
-   "replace": "nLT3qsij6as"
-  },
-  {
-   "id": "e015",
-   "title": "What if an early tribe got a mirror?",
-   "desc": "There is another chief in there. He looks angry.",
-   "replace": "gQjqCnLrusY"
-  },
-  {
-   "id": "e016",
-   "title": "What if an early tribe got an alarm clock?",
-   "desc": "He killed it. It came back nine minutes later.",
-   "replace": "tKAcuzUzJa0"
-  },
-  {
    "id": "e017",
    "title": "What if an early tribe got super glue?",
    "desc": "He only wanted to fix his chair."
@@ -128,27 +56,29 @@
   "e009": "h6KOlTpK1io",
   "e010": "8-iGBJQQCDQ",
   "e005": "q04XuwUDobQ",
-  "e006": "I_SNye7fcBI",
-  "e007": "oDccfdYYTdU",
-  "e008": "S5Pj9Dgo-hs",
-  "e011": "L7vDbQ-QNHU",
-  "e012": "Wilh9-n_Eg4",
-  "e013": "g9nrDRKg8h8",
-  "e014": "nLT3qsij6as",
-  "e015": "gQjqCnLrusY",
-  "e016": "tKAcuzUzJa0"
+  "e006": "9Mlw4h-7m_o",
+  "e007": "9obiLXzGaBA",
+  "e008": "SaZAJJN16mI",
+  "e011": "1vGiMWouM0E",
+  "e012": "Fy9QJWNBrrE",
+  "e013": "n95opj37FIs",
+  "e014": "Bp4Edbch2GE",
+  "e015": "7IR8PnjfMQw",
+  "e016": "l47MULknBNw",
+  "e020": "30QtsrRdedA"
  },
  "doing": {
-  "id": "e022",
-  "thing": "a potato",
-  "comment": "UgwaSdufT3ZXYmwR40Z4AaABAg"
+  "id": "e023",
+  "thing": "giant poop",
+  "comment": "Ugw-KtcVAUN1rYsEvJ94AaABAg"
  },
  "tries": {
-  "2026-12-27": 2
+  "2026-12-28": 1
  },
  "fails": {
   "Ugxy6-ztvhGUBsgK9514AaABAg": 1,
-  "UgwaSdufT3ZXYmwR40Z4AaABAg": 2
+  "UgwaSdufT3ZXYmwR40Z4AaABAg": 2,
+  "Ugw-KtcVAUN1rYsEvJ94AaABAg": 1
  },
  "made": {
   "2026-12-26": 1
