@@ -1,6 +1,6 @@
 {
  "pause": false,
- "n": 23,
+ "n": 24,
  "used": [
   "AI",
   "a book",
@@ -33,7 +33,8 @@
   "Ugxy6-ztvhGUBsgK9514AaABAg",
   "UgwaSdufT3ZXYmwR40Z4AaABAg",
   "UgyCsQUz6QR_oN6ixMN4AaABAg",
-  "Ugx4R70w51e12WxGDhJ4AaABAg"
+  "Ugx4R70w51e12WxGDhJ4AaABAg",
+  "Ugw-KtcVAUN1rYsEvJ94AaABAg"
  ],
  "queue": [
   {
@@ -68,17 +69,17 @@
   "e020": "30QtsrRdedA"
  },
  "doing": {
-  "id": "e023",
+  "id": "e024",
   "thing": "giant poop",
   "comment": "Ugw-KtcVAUN1rYsEvJ94AaABAg"
  },
  "tries": {
-  "2026-12-28": 1
+  "2026-12-28": 2
  },
  "fails": {
   "Ugxy6-ztvhGUBsgK9514AaABAg": 1,
   "UgwaSdufT3ZXYmwR40Z4AaABAg": 2,
-  "Ugw-KtcVAUN1rYsEvJ94AaABAg": 1
+  "Ugw-KtcVAUN1rYsEvJ94AaABAg": 2
  },
  "made": {
   "2026-12-26": 1
