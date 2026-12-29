@@ -1,6 +1,6 @@
 {
  "pause": false,
- "n": 24,
+ "n": 25,
  "used": [
   "AI",
   "a book",
@@ -69,17 +69,18 @@
   "e020": "30QtsrRdedA"
  },
  "doing": {
-  "id": "e024",
-  "thing": "giant poop",
-  "comment": "Ugw-KtcVAUN1rYsEvJ94AaABAg"
+  "id": "e025",
+  "thing": "wet concrete",
+  "comment": "UgxwT9A-XWz8CSBhR7B4AaABAg"
  },
  "tries": {
-  "2026-12-28": 2
+  "2026-12-28": 3
  },
  "fails": {
   "Ugxy6-ztvhGUBsgK9514AaABAg": 1,
   "UgwaSdufT3ZXYmwR40Z4AaABAg": 2,
-  "Ugw-KtcVAUN1rYsEvJ94AaABAg": 2
+  "Ugw-KtcVAUN1rYsEvJ94AaABAg": 2,
+  "UgxwT9A-XWz8CSBhR7B4AaABAg": 1
  },
  "made": {
   "2026-12-26": 1
