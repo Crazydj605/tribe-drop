@@ -1,6 +1,6 @@
 {
  "pause": false,
- "n": 26,
+ "n": 27,
  "used": [
   "AI",
   "a book",
@@ -34,7 +34,8 @@
   "UgwaSdufT3ZXYmwR40Z4AaABAg",
   "UgyCsQUz6QR_oN6ixMN4AaABAg",
   "Ugx4R70w51e12WxGDhJ4AaABAg",
-  "Ugw-KtcVAUN1rYsEvJ94AaABAg"
+  "Ugw-KtcVAUN1rYsEvJ94AaABAg",
+  "UgyhC4UOHdS-xpCZg814AaABAg"
  ],
  "queue": [],
  "sent": {
@@ -56,19 +57,19 @@
   "e019": "-OHbqJPTvWo"
  },
  "doing": {
-  "id": "e026",
-  "thing": "a fancy cheese wheel",
+  "id": "e027",
+  "thing": "giant cheese wheel",
   "comment": "UgyhC4UOHdS-xpCZg814AaABAg"
  },
  "tries": {
-  "2026-12-29": 1
+  "2026-12-29": 2
  },
  "fails": {
   "Ugxy6-ztvhGUBsgK9514AaABAg": 1,
   "UgwaSdufT3ZXYmwR40Z4AaABAg": 2,
   "Ugw-KtcVAUN1rYsEvJ94AaABAg": 2,
   "UgxwT9A-XWz8CSBhR7B4AaABAg": 1,
-  "UgyhC4UOHdS-xpCZg814AaABAg": 1
+  "UgyhC4UOHdS-xpCZg814AaABAg": 2
  },
  "made": {
   "2026-12-26": 1
