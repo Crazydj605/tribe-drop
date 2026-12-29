@@ -1,6 +1,6 @@
 {
  "pause": false,
- "n": 25,
+ "n": 26,
  "used": [
   "AI",
   "a book",
@@ -36,23 +36,7 @@
   "Ugx4R70w51e12WxGDhJ4AaABAg",
   "Ugw-KtcVAUN1rYsEvJ94AaABAg"
  ],
- "queue": [
-  {
-   "id": "e017",
-   "title": "What if an early tribe got super glue?",
-   "desc": "He only wanted to fix his chair."
-  },
-  {
-   "id": "e018",
-   "title": "What if an early tribe got bubble wrap?",
-   "desc": "There is one bubble left. Nobody is blinking."
-  },
-  {
-   "id": "e019",
-   "title": "What if an early tribe got hot sauce?",
-   "desc": "He thought it was juice."
-  }
- ],
+ "queue": [],
  "sent": {
   "e009": "h6KOlTpK1io",
   "e010": "8-iGBJQQCDQ",
@@ -66,21 +50,25 @@
   "e014": "Bp4Edbch2GE",
   "e015": "7IR8PnjfMQw",
   "e016": "l47MULknBNw",
-  "e020": "30QtsrRdedA"
+  "e020": "30QtsrRdedA",
+  "e017": "HcNp3qecOoQ",
+  "e018": "SMr4jsUt32M",
+  "e019": "-OHbqJPTvWo"
  },
  "doing": {
-  "id": "e025",
-  "thing": "wet concrete",
-  "comment": "UgxwT9A-XWz8CSBhR7B4AaABAg"
+  "id": "e026",
+  "thing": "a fancy cheese wheel",
+  "comment": "UgyhC4UOHdS-xpCZg814AaABAg"
  },
  "tries": {
-  "2026-12-28": 3
+  "2026-12-29": 1
  },
  "fails": {
   "Ugxy6-ztvhGUBsgK9514AaABAg": 1,
   "UgwaSdufT3ZXYmwR40Z4AaABAg": 2,
   "Ugw-KtcVAUN1rYsEvJ94AaABAg": 2,
-  "UgxwT9A-XWz8CSBhR7B4AaABAg": 1
+  "UgxwT9A-XWz8CSBhR7B4AaABAg": 1,
+  "UgyhC4UOHdS-xpCZg814AaABAg": 1
  },
  "made": {
   "2026-12-26": 1
