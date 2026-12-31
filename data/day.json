@@ -1,6 +1,6 @@
 {
  "pause": false,
- "n": 28,
+ "n": 29,
  "used": [
   "AI",
   "a book",
@@ -64,19 +64,20 @@
   "e019": "-OHbqJPTvWo"
  },
  "doing": {
-  "id": "e028",
-  "thing": "wet concrete",
-  "comment": "UgxwT9A-XWz8CSBhR7B4AaABAg"
+  "id": "e029",
+  "thing": "human history video tape",
+  "comment": "Ugzw_WfNvew1ynWzOo14AaABAg"
  },
  "tries": {
-  "2026-12-29": 3
+  "2026-12-31": 1
  },
  "fails": {
   "Ugxy6-ztvhGUBsgK9514AaABAg": 1,
   "UgwaSdufT3ZXYmwR40Z4AaABAg": 2,
   "Ugw-KtcVAUN1rYsEvJ94AaABAg": 2,
   "UgxwT9A-XWz8CSBhR7B4AaABAg": 2,
-  "UgyhC4UOHdS-xpCZg814AaABAg": 2
+  "UgyhC4UOHdS-xpCZg814AaABAg": 2,
+  "Ugzw_WfNvew1ynWzOo14AaABAg": 1
  },
  "made": {
   "2026-12-26": 1
