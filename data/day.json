@@ -1,6 +1,6 @@
 {
  "pause": false,
- "n": 29,
+ "n": 30,
  "used": [
   "AI",
   "a book",
@@ -42,7 +42,8 @@
   "UgyyG-6O4uYn7mpizFR4AaABAg",
   "UgyQRBxmliMknWNBXkR4AaABAg",
   "UgwNkONt8qvOzVN5rc54AaABAg",
-  "UgxPpZdzLekLdro9RkN4AaABAg"
+  "UgxPpZdzLekLdro9RkN4AaABAg",
+  "Ugzw_WfNvew1ynWzOo14AaABAg"
  ],
  "queue": [],
  "sent": {
@@ -64,12 +65,12 @@
   "e019": "-OHbqJPTvWo"
  },
  "doing": {
-  "id": "e029",
+  "id": "e030",
   "thing": "human history video tape",
   "comment": "Ugzw_WfNvew1ynWzOo14AaABAg"
  },
  "tries": {
-  "2026-12-31": 1
+  "2026-12-31": 2
  },
  "fails": {
   "Ugxy6-ztvhGUBsgK9514AaABAg": 1,
@@ -77,7 +78,7 @@
   "Ugw-KtcVAUN1rYsEvJ94AaABAg": 2,
   "UgxwT9A-XWz8CSBhR7B4AaABAg": 2,
   "UgyhC4UOHdS-xpCZg814AaABAg": 2,
-  "Ugzw_WfNvew1ynWzOo14AaABAg": 1
+  "Ugzw_WfNvew1ynWzOo14AaABAg": 2
  },
  "made": {
   "2026-12-26": 1
