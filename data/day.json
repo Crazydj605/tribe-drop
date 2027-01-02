@@ -1,6 +1,6 @@
 {
  "pause": false,
- "n": 30,
+ "n": 31,
  "used": [
   "AI",
   "a book",
@@ -65,12 +65,12 @@
   "e019": "-OHbqJPTvWo"
  },
  "doing": {
-  "id": "e030",
-  "thing": "human history video tape",
-  "comment": "Ugzw_WfNvew1ynWzOo14AaABAg"
+  "id": "e031",
+  "thing": "an umbrella",
+  "comment": null
  },
  "tries": {
-  "2026-12-31": 2
+  "2027-01-02": 1
  },
  "fails": {
   "Ugxy6-ztvhGUBsgK9514AaABAg": 1,
